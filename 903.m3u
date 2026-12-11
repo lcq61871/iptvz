@@ -218,13 +218,19 @@ http://104.152.209.49:8181/720p/cctv5p.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",Super Tennis IT
 https://d2bbbc1corbwv1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bllikk0toovuo/e25701ce-93e9-48c7-b6cb-291d9373a50f/2.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",Tennis Channel
+http://live.iptvtotaal.com:8000/039297388/686957770/158416
+#EXTINF:-1 group-title="🏟️体育赛事",Tennis Channel
 http://89.187.179.148:826/1368/gXwiagaXda/31209
 #EXTINF:-1 group-title="🏟️体育赛事",Tennis Channel 2
 http://89.187.179.148:826/1368/gXwiagaXda/119668
 #EXTINF:-1 group-title="🏟️体育赛事",Sky Sports Tennis UK
+http://live.iptvtotaal.com:8000/039297388/686957770/157769
+#EXTINF:-1 group-title="🏟️体育赛事",Sky Sports Tennis UK
 http://89.187.179.148:826/1368/gXwiagaXda/120357
 #EXTINF:-1 group-title="🏟️体育赛事",Sky Sports Main Event UK
 http://89.187.179.148:826/1368/gXwiagaXda/120351
+#EXTINF:-1 group-title="🏟️体育赛事",Sky Sports F1 UK
+http://live.iptvtotaal.com:8000/039297388/686957770/157760
 #EXTINF:-1 group-title="🏟️体育赛事",Sky Sports F1 UK
 http://89.187.179.148:826/1368/gXwiagaXda/120348
 #EXTINF:-1 group-title="🏟️体育赛事",beIN Sports 1 AU
