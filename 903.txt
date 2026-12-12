@@ -2,6 +2,8 @@
 
 南宁新闻综合,http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 南宁都市生活,http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+广西卫视,http://1.192.242.60:8188/rtp/239.16.20.84:10840
+湖南卫视,http://1.192.242.60:8188/rtp/239.16.20.72:10720
 凤凰资讯,https://cdn.qd.je/163189/fhzx
 凤凰香港,https://cdn.qd.je/163189/fhhk
 
@@ -45,6 +47,8 @@ CCTV17农业农村,http://bobohome.ignorelist.com:20247/migu?id=673168256.m3u8
 
 南宁新闻综合,http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 南宁都市生活,http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+广西卫视,http://1.192.242.60:8188/rtp/239.16.20.84:10840
+湖南卫视,http://1.192.242.60:8188/rtp/239.16.20.72:10720
 凤凰资讯,https://cdn.qd.je/163189/fhzx
 凤凰香港,https://cdn.qd.je/163189/fhhk
 
