@@ -3,6 +3,10 @@
 http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 #EXTINF:-1 group-title="南央视",南宁都市生活
 http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+#EXTINF:-1 group-title="南央视",广西卫视
+http://1.192.242.60:8188/rtp/239.16.20.84:10840
+#EXTINF:-1 group-title="南央视",湖南卫视
+http://1.192.242.60:8188/rtp/239.16.20.72:10720
 #EXTINF:-1 group-title="南央视",凤凰资讯
 https://cdn.qd.je/163189/fhzx
 #EXTINF:-1 group-title="南央视",凤凰香港
@@ -79,6 +83,10 @@ http://bobohome.ignorelist.com:20247/migu?id=673168256.m3u8
 http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 #EXTINF:-1 group-title="咪咕央视1",南宁都市生活
 http://hls.nntv.cn/nnlive/WLSH_24.m3u8
+#EXTINF:-1 group-title="咪咕央视1",广西卫视
+http://1.192.242.60:8188/rtp/239.16.20.84:10840
+#EXTINF:-1 group-title="咪咕央视1",湖南卫视
+http://1.192.242.60:8188/rtp/239.16.20.72:10720
 #EXTINF:-1 group-title="咪咕央视1",凤凰资讯
 https://cdn.qd.je/163189/fhzx
 #EXTINF:-1 group-title="咪咕央视1",凤凰香港
