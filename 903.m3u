@@ -642,72 +642,38 @@ http://192.168.31.4:8767/cetv1.m3u8
 #EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",国学频道
 http://192.168.31.4:8767/guoxue.m3u8
 #EXTINF:-1 group-title="北央视",CCTV-1综合
-http://1.192.242.60:8188/rtp/239.16.20.1:10010
-#EXTINF:-1 group-title="北央视",CCTV-2财经
-http://1.192.242.60:8188/rtp/239.16.20.2:10020
-#EXTINF:-1 group-title="北央视",CCTV-3综艺
-http://1.192.242.60:8188/rtp/239.16.20.3:10030
-#EXTINF:-1 group-title="北央视",CCTV-4中文国际
-http://1.192.242.60:8188/rtp/239.16.20.4:10040
-#EXTINF:-1 group-title="北央视",CCTV-5体育
-http://1.192.242.60:8188/rtp/239.16.20.53:10530
-#EXTINF:-1 group-title="北央视",CCTV-5+体育赛事
-http://1.192.242.60:8188/rtp/239.16.20.5:10050
-#EXTINF:-1 group-title="北央视",CCTV-6电影
-http://1.192.242.60:8188/rtp/239.16.20.6:10060
-#EXTINF:-1 group-title="北央视",CCTV-7国防军事
-http://1.192.242.60:8188/rtp/239.16.20.51:10510
-#EXTINF:-1 group-title="北央视",CCTV-8电视剧
-http://1.192.242.60:8188/rtp/239.16.20.8:10080
-#EXTINF:-1 group-title="北央视",CCTV-9纪录
-http://1.192.242.60:8188/rtp/239.16.20.9:10090
-#EXTINF:-1 group-title="北央视",CCTV-10科教
-http://1.192.242.60:8188/rtp/239.16.20.10:10100
-#EXTINF:-1 group-title="北央视",CCTV-11戏曲
-http://1.192.242.60:8188/rtp/239.16.20.11:10110
-#EXTINF:-1 group-title="北央视",CCTV-12社会与法
-http://1.192.242.60:8188/rtp/239.16.20.12:10120
-#EXTINF:-1 group-title="北央视",CCTV-13新闻
-http://1.192.242.60:8188/rtp/239.16.20.13:10130
-#EXTINF:-1 group-title="北央视",CCTV-14少儿
-http://1.192.242.60:8188/rtp/239.16.20.14:10140
-#EXTINF:-1 group-title="北央视",CCTV-15音乐
-http://1.192.242.60:8188/rtp/239.16.20.15:10150
-#EXTINF:-1 group-title="北央视",CCTV-17农业农村
-http://1.192.242.60:8188/rtp/239.16.20.7:10070
-#EXTINF:-1 group-title="东央视",CCTV-1综合
 http://171.8.138.91:8800/rtp/239.16.20.1:10010
-#EXTINF:-1 group-title="东央视",CCTV-2财经
+#EXTINF:-1 group-title="北央视",CCTV-2财经
 http://171.8.138.91:8800/rtp/239.16.20.2:10020
-#EXTINF:-1 group-title="东央视",CCTV-3综艺
+#EXTINF:-1 group-title="北央视",CCTV-3综艺
 http://171.8.138.91:8800/rtp/239.16.20.3:10030
-#EXTINF:-1 group-title="东央视",CCTV-4中文国际
+#EXTINF:-1 group-title="北央视",CCTV-4中文国际
 http://171.8.138.91:8800/rtp/239.16.20.4:10040
-#EXTINF:-1 group-title="东央视",CCTV-5体育
+#EXTINF:-1 group-title="北央视",CCTV-5体育
 http://171.8.138.91:8800/rtp/239.16.20.53:10530
-#EXTINF:-1 group-title="东央视",CCTV-5+体育赛事
+#EXTINF:-1 group-title="北央视",CCTV-5+体育赛事
 http://171.8.138.91:8800/rtp/239.16.20.5:10050
-#EXTINF:-1 group-title="东央视",CCTV-6电影
+#EXTINF:-1 group-title="北央视",CCTV-6电影
 http://171.8.138.91:8800/rtp/239.16.20.6:10060
-#EXTINF:-1 group-title="东央视",CCTV-7国防军事
+#EXTINF:-1 group-title="北央视",CCTV-7国防军事
 http://171.8.138.91:8800/rtp/239.16.20.51:10510
-#EXTINF:-1 group-title="东央视",CCTV-8电视剧
+#EXTINF:-1 group-title="北央视",CCTV-8电视剧
 http://171.8.138.91:8800/rtp/239.16.20.8:10080
-#EXTINF:-1 group-title="东央视",CCTV-9纪录
+#EXTINF:-1 group-title="北央视",CCTV-9纪录
 http://171.8.138.91:8800/rtp/239.16.20.9:10090
-#EXTINF:-1 group-title="东央视",CCTV-10科教
+#EXTINF:-1 group-title="北央视",CCTV-10科教
 http://171.8.138.91:8800/rtp/239.16.20.10:10100
-#EXTINF:-1 group-title="东央视",CCTV-11戏曲
+#EXTINF:-1 group-title="北央视",CCTV-11戏曲
 http://171.8.138.91:8800/rtp/239.16.20.11:10110
-#EXTINF:-1 group-title="东央视",CCTV-12社会与法
+#EXTINF:-1 group-title="北央视",CCTV-12社会与法
 http://171.8.138.91:8800/rtp/239.16.20.12:10120
-#EXTINF:-1 group-title="东央视",CCTV-13新闻
+#EXTINF:-1 group-title="北央视",CCTV-13新闻
 http://171.8.138.91:8800/rtp/239.16.20.13:10130
-#EXTINF:-1 group-title="东央视",CCTV-14少儿
+#EXTINF:-1 group-title="北央视",CCTV-14少儿
 http://171.8.138.91:8800/rtp/239.16.20.14:10140
-#EXTINF:-1 group-title="东央视",CCTV-15音乐
+#EXTINF:-1 group-title="北央视",CCTV-15音乐
 http://171.8.138.91:8800/rtp/239.16.20.15:10150
-#EXTINF:-1 group-title="东央视",CCTV-17农业农村
+#EXTINF:-1 group-title="北央视",CCTV-17农业农村
 http://171.8.138.91:8800/rtp/239.16.20.7:10070
 #EXTINF:-1 group-title="西央视",CCTV-1综合
 http://106.59.3.189:55555/udp/239.200.201.135:8880
