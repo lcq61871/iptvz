@@ -121,9 +121,7 @@ CCTV-5体育D,http://104.152.209.49:8181/720p/cctv5.m3u8
 CCTV-5+HDD,http://104.152.209.49:8181/720p/cctv5p.m3u8
 
 Super Tennis IT,https://d2bbbc1corbwv1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bllikk0toovuo/e25701ce-93e9-48c7-b6cb-291d9373a50f/2.m3u8
-Tennis Channel,http://live.iptvtotaal.com:8000/039297388/686957770/158416
 Sky Sports Tennis UK,https://tv.garysclub.us.ci/live/ch_450df3fe/index.m3u8?key=pTnj4dc9w7vKf62i
-Sky Sports Tennis UK,http://live.iptvtotaal.com:8000/039297388/686957770/157769
 DIGI 4K RO,https://tv.garysclub.us.ci/live/ch_3902e727/index.m3u8?key=uHWca4qmr1ZyZosk
 ESPN 4K,https://tv.garysclub.us.ci/live/ch_371c7f9f/index.m3u8?key=BQk_atv7abFLblwW
 NOW Sports 1 HK,https://tv.garysclub.us.ci/live/ch_7f568278/index.m3u8?key=57wQfvf2UsTgWPbo
