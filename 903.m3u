@@ -4,9 +4,9 @@ http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 #EXTINF:-1 group-title="南央视",南宁都市生活
 http://hls.nntv.cn/nnlive/WLSH_24.m3u8
 #EXTINF:-1 group-title="南央视",广西卫视
-http://1.192.242.60:8188/rtp/239.16.20.84:10840
+http://124.112.188.208:4022/rtp/238.1.78.70:6432
 #EXTINF:-1 group-title="南央视",湖南卫视
-http://1.192.242.60:8188/rtp/239.16.20.72:10720
+http://124.112.188.208:4022/rtp/238.1.78.160:7152
 #EXTINF:-1 group-title="南央视",凤凰资讯
 https://cdn.qd.je/163189/fhzx
 #EXTINF:-1 group-title="南央视",凤凰香港
@@ -237,10 +237,6 @@ https://tv.garysclub.us.ci/live/ch_a9127319/index.m3u8?key=saKbgDtp25bC8YT9
 https://tv.garysclub.us.ci/live/ch_2d9c73e4/index.m3u8?key=PKY7IRuiDbDml5wf
 #EXTINF:-1 group-title="🏟️体育赛事",Sky Sports Football UK
 https://tv.garysclub.us.ci/live/ch_059f2647/index.m3u8?key=tds5U-PnifbbCHOO
-#EXTINF:-1 group-title="🏟️体育赛事",Sky Sports F1 UK
-http://live.iptvtotaal.com:8000/039297388/686957770/157760
-#EXTINF:-1 group-title="🏟️体育赛事",DAZN Ringside
-https://amg00451-dazn-daznringside-lgus-2f6xc.amagi.tv/ts-us-w2-n2/playlist/amg00451-dazn-daznringside-lgus/cb573d18796c648b92d43b67cef94982847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258ae714cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f9e70f11db69f7b6014bc32e45fa83439fd501b3d6805a83118473a41398c7f0dad218808c80599706e627475c276b90837c9ec856b3a8f50354a7550d703776c39cbedf6519bb1d31369ffecfac2bf312dafb42eb050c972dac72de42e00cab0db4af48a3a6c9b828240282e7705c7ddc8fc98bff267db96bfaa9ecaf1c16f4cd305d71e04efd1d0619bbd8f64efca97897b230cbb0661337d482409791c0e485d5b66eb216f79db5f253434a704a06834bab9968cf30cd7ddaa1794c6769619bb376e1b9ed67004772dcc334b8121faa959f82cd093ede611f289b0aa860314dfe134948c409c6bb1040a6112fa16f7e9137348451b2bf28e5b5d8ea0828b0d0d3308f05818e2df6c630964e13773196dc18621f3017bcef621e7e6fca40f3c0c3fb727b6c869df6c8e9760f34102d7731d1908d179a8ad3671410c021410a112b3eb025eb33a46a22012ada50d2bc197a840b245f8acd55667b5ca6f79fa0aaf3f71ef615bccef92a613a4973ae270a346bc6a4812b8d5225455b6db030577792357f77d8b9f4bfe4ea02cf9877e43c67026ac6f51e457b3f190831bfb55efe7dc7ac349da6901da6818c1656cb3db311069bc2cf65f7e3f3a82562ab8b672958a1f615f65a02e92a8e55e2be71dca31b0409324444c787508d31d3b3a1e61baa138f7a2d5ac65d86c696d9be6752f4df4d3a2507277e15354d022396f9f0595a3886d326e24ea8ef50bf4b57363248da870c2cf6821927b81048498685f4a682ee263cf734841faf6107b519043e93aa528eb89bc3c7dd143e6bd8b2b802b2a78995d5c6cf541261060bb2e77e6a43e116d5b15d91c77b7deb9ac5f0db1cf11f860e8ea58b749b56cdcab81de0858eeee97e015f594e8eaf9d962fee8f35758952ed6c0e21a1d0909e0dfadeaf497fee4df2f76f04c8055979f999c65eb241d3e73d39a984664cdb6020d892944c75f30788151c49c3f4bc5c23a5ac6745cef0ef952469ce6d35e1494760de0d90e59e4f1f2b388e622b8b2a019e7e87c9a33131af61f914420702011708c2411e568ce4a5ce68d0b6bacb180d810c880e2cbe398bcb44b3b005ede78e93fca050edc086906ee1b89559c983b73de2d7f750e6428a22ff3b64b4d6dfff87c2c6beddd01c53225b25f106e57980cfa59d74495f348e4f737d21f219cc1c1a13baf0159bf7033cdd9eca0acd50001e420c669b50febd05584926bee37fb6d47e2d3c3f67a69050f75b9f6d3fa97b3bfd1666191a477544a19cc2529e0ad465bef95c4fb4d6e0ec76a9fc718edcb5e7bc481acb1d731d1fd7e4d9e3a52b5fcb9d84953a7f92ab34e56212171fc28bf2096bb8864e45dfad8273b7b919f73b3e1860df89ee7f8d488b3cee5048c979b6db487ec699132431e66ec19e9320709f2eb5626ef1f1045c3dabc577ae157ad12cff31/171/1920x1080_5903040/index.m3u8
 #EXTINF:-1 group-title="咪咕体育",至臻视界4K
 https://lnitv.cn:55555/data/api/m.php?id=3000000010000015686
 #EXTINF:-1 group-title="咪咕体育",咪咕直播24K
@@ -501,124 +497,6 @@ http://89.187.179.148:826/1368/gXwiagaXda/117483
 http://89.187.179.148:826/1368/gXwiagaXda/117484
 #EXTINF:-1 group-title="咪咕体育",Peacock 10 (Not 24/7)
 http://89.187.179.148:826/1368/gXwiagaXda/117485
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视
-http://lcq6182.x3322.net:8767/hnws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-1 综合
-http://lcq6182.x3322.net:8767/cctv1.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-2 财经
-http://lcq6182.x3322.net:8767/cctv2.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-3 综艺
-http://lcq6182.x3322.net:8767/cctv3.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4 中文国际
-http://lcq6182.x3322.net:8767/cctv4.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-5 体育
-http://lcq6182.x3322.net:8767/cctv5.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-5+ 体育赛事
-http://lcq6182.x3322.net:8767/cctv5p.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-6 电影
-http://lcq6182.x3322.net:8767/cctv6.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-7 国防军事
-http://lcq6182.x3322.net:8767/cctv7.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-8 电视剧
-http://lcq6182.x3322.net:8767/cctv8.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-9 纪录
-http://lcq6182.x3322.net:8767/cctv9.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-10 科教
-http://lcq6182.x3322.net:8767/cctv10.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-11 戏曲
-http://lcq6182.x3322.net:8767/cctv11.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-12 社会与法
-http://lcq6182.x3322.net:8767/cctv12.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-13 新闻
-http://lcq6182.x3322.net:8767/cctv13.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-14 少儿
-http://lcq6182.x3322.net:8767/cctv14.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-15 音乐
-http://lcq6182.x3322.net:8767/cctv15.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 奥林匹克
-http://lcq6182.x3322.net:8767/cctv16.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-16 4K
-http://lcq6182.x3322.net:8767/cctv164k.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-17 农业农村
-http://lcq6182.x3322.net:8767/cctv17.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-4K 超高清
-http://lcq6182.x3322.net:8767/cctv4k.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV-8K 超高清
-http://lcq6182.x3322.net:8767/cctv8k.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CGTN 纪录
-http://lcq6182.x3322.net:8767/cgtndoc.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV 风云剧场
-http://lcq6182.x3322.net:8767/cctvfyjc.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV 第一剧场
-http://lcq6182.x3322.net:8767/cctvdyjc.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV 怀旧剧场
-http://lcq6182.x3322.net:8767/cctvhjjc.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卫视
-http://192.168.31.4:8767/bjws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江苏卫视
-http://192.168.31.4:8767/jsws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",东方卫视
-http://192.168.31.4:8767/dfws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",浙江卫视
-http://192.168.31.4:8767/zjws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖北卫视
-http://192.168.31.4:8767/hbws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",广东卫视
-http://192.168.31.4:8767/gdws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",广西卫视
-http://192.168.31.4:8767/gxws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",黑龙江卫视
-http://192.168.31.4:8767/hljws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",海南卫视
-http://192.168.31.4:8767/hainanws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",重庆卫视
-http://192.168.31.4:8767/cqws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",深圳卫视
-http://192.168.31.4:8767/szws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",四川卫视
-http://192.168.31.4:8767/scws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",河南卫视
-http://192.168.31.4:8767/henanws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",东南卫视
-http://192.168.31.4:8767/dnws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",贵州卫视
-http://192.168.31.4:8767/gzws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江西卫视
-http://192.168.31.4:8767/jxws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",辽宁卫视
-http://192.168.31.4:8767/lnws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",安徽卫视
-http://192.168.31.4:8767/ahws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",河北卫视
-http://192.168.31.4:8767/hebws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",山东卫视
-http://192.168.31.4:8767/sdws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",天津卫视
-http://192.168.31.4:8767/tjws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",吉林卫视
-http://192.168.31.4:8767/jlws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",陕西卫视
-http://192.168.31.4:8767/saxws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",宁夏卫视
-http://192.168.31.4:8767/nxws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",内蒙古卫视
-http://192.168.31.4:8767/nmgws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",云南卫视
-http://192.168.31.4:8767/ynws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",山西卫视
-http://192.168.31.4:8767/shanxiws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",甘肃卫视
-http://192.168.31.4:8767/gsws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",青海卫视
-http://192.168.31.4:8767/qhws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",西藏卫视
-http://192.168.31.4:8767/xizangws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",新疆卫视
-http://192.168.31.4:8767/xjws.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CETV-1
-http://192.168.31.4:8767/cetv1.m3u8
-#EXTINF:-1 group-title="咪咕体育" catchup="append" catchup-days="7" catchup-source="?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",国学频道
-http://192.168.31.4:8767/guoxue.m3u8
 #EXTINF:-1 group-title="北央视",CCTV-1综合
 http://1.192.242.60:8188/rtp/239.16.20.1:10010
 #EXTINF:-1 group-title="北央视",CCTV-2财经
@@ -653,6 +531,66 @@ http://1.192.242.60:8188/rtp/239.16.20.14:10140
 http://1.192.242.60:8188/rtp/239.16.20.15:10150
 #EXTINF:-1 group-title="北央视",CCTV-17农业农村
 http://1.192.242.60:8188/rtp/239.16.20.7:10070
+#EXTINF:-1 group-title="东央视",CCTV-1综合
+http://124.112.188.208:4022/rtp/238.1.78.166:7200
+#EXTINF:-1 group-title="东央视",CCTV-2财经
+http://124.112.188.208:4022/rtp/238.1.78.235:7752
+#EXTINF:-1 group-title="东央视",CCTV-3综艺
+http://124.112.188.208:4022/rtp/238.1.78.170:7232
+#EXTINF:-1 group-title="东央视",CCTV-4中文国际
+http://124.112.188.208:4022/rtp/238.1.78.236:7760
+#EXTINF:-1 group-title="东央视",CCTV-5体育
+http://124.112.188.208:4022/rtp/238.1.78.171:7240
+#EXTINF:-1 group-title="东央视",CCTV-6电影
+http://124.112.188.208:4022/rtp/238.1.78.172:7248
+#EXTINF:-1 group-title="东央视",CCTV-7国防军事
+http://124.112.188.208:4022/rtp/238.1.78.239:7784
+#EXTINF:-1 group-title="东央视",CCTV-8电视剧
+http://124.112.188.208:4022/rtp/238.1.78.173:7256
+#EXTINF:-1 group-title="东央视",CCTV-9纪录
+http://124.112.188.208:4022/rtp/238.1.78.240:7792
+#EXTINF:-1 group-title="东央视",CCTV-10科教
+http://124.112.188.208:4022/rtp/238.1.78.241:7800
+#EXTINF:-1 group-title="东央视",CCTV-11戏曲
+http://124.112.188.208:4022/rtp/238.1.78.206:7502
+#EXTINF:-1 group-title="东央视",CCTV-12社会与法
+http://124.112.188.208:4022/rtp/238.1.78.242:7808
+#EXTINF:-1 group-title="东央视",CCTV-13新闻
+http://124.112.188.208:4022/rtp/238.1.79.35:4392
+#EXTINF:-1 group-title="东央视",CCTV-14少儿
+http://124.112.188.208:4022/rtp/238.1.78.243:7816
+#EXTINF:-1 group-title="东央视",CCTV-15音乐
+http://124.112.188.208:4022/rtp/238.1.78.222:7648
+#EXTINF:-1 group-title="东央视",CCTV-17农业农村
+http://124.112.188.208:4022/rtp/238.1.78.178:7296
+#EXTINF:-1 group-title="东央视",CCTV-5+体育赛事
+http://124.112.188.208:4022/rtp/238.1.78.237:7768
+#EXTINF:-1 group-title="东央视",CCTV4K超高清
+http://124.112.188.208:4022/rtp/238.1.78.137:6968
+#EXTINF:-1 group-title="东央视",CCTV怀旧剧场
+http://124.112.188.208:4022/rtp/238.1.79.61:4624
+#EXTINF:-1 group-title="东央视",CCTV风云剧场
+http://124.112.188.208:4022/rtp/238.1.79.62:4632
+#EXTINF:-1 group-title="东央视",CCTV第一剧场
+http://124.112.188.208:4022/rtp/238.1.79.63:4640
+#EXTINF:-1 group-title="东央视",CCTV电视指南
+http://124.112.188.208:4022/rtp/238.1.79.53:4560
+#EXTINF:-1 group-title="东央视",CCTV央视文化精品
+http://124.112.188.208:4022/rtp/238.1.79.54:4568
+#EXTINF:-1 group-title="东央视",CCTV女性时尚
+http://124.112.188.208:4022/rtp/238.1.79.55:4576
+#EXTINF:-1 group-title="东央视",CCTV兵器科技
+http://124.112.188.208:4022/rtp/238.1.79.56:4584
+#EXTINF:-1 group-title="东央视",CCTV风云足球
+http://124.112.188.208:4022/rtp/238.1.79.57:4592
+#EXTINF:-1 group-title="东央视",CCTV世界地理
+http://124.112.188.208:4022/rtp/238.1.79.60:4616
+#EXTINF:-1 group-title="东央视",CCTV风云音乐
+http://124.112.188.208:4022/rtp/238.1.79.64:4648
+#EXTINF:-1 group-title="东央视",CCTV高尔夫网球
+http://124.112.188.208:4022/rtp/238.1.79.58:4600
+#EXTINF:-1 group-title="东央视",CCTV央视台球
+http://124.112.188.208:4022/rtp/238.1.79.59:4608
 #EXTINF:-1 group-title="西央视",CCTV-1综合
 http://106.59.3.189:55555/udp/239.200.201.135:8880
 #EXTINF:-1 group-title="西央视",CCTV-1综合
