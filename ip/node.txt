@@ -5,4 +5,14 @@ anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?peer=rtifgjdr.df6h451rh.xin&ins
 hysteria2://hr4C33iE6Pzy0dun@gary02.1688848.xyz:50369?peer=www.bing.com&insecure=1&alpn=h3#US-自己美国
 ss://YWVzLTI1Ni1nY206MGRjMGI0ZTgtYjcyZS0zNjAzLWJhZGUtMDU2MDlmOTEzMmMw@v.4.g.6.4.0.6.9.6.hk01-ae5.entry.v51124-3a.qpon:19273?#🇩🇪DE¹-US⁰_8|13%|GPT⁺|GM⁻|CP|YT|TK|NF|D+|X|Succeed|[广播|机房] 
 
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@38.143.66.146:19999?#Rose%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20US%20%7C%20SS%20%7C%20411
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.200.9:19999?#Rose%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20TW%20%7C%20SS%20%7C%2083
+
+
+
+
+
+
+
 vless://cd3d8e5c-794f-4c34-8222-59d3e99e35fe@104.20.63.254:443?encryption=none&security=tls&type=ws&host=joeypg.ezbiz.dynv6.net&path=%2F%3Fed%3D2048&allowInsecure=1#🇩🇪DE¹-US⁰_8|13%|GPT⁺|GM⁻|CP|YT|TK|NF|D+|X|Succeed|[原11广播|机房]
