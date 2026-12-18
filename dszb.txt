@@ -119,7 +119,8 @@ Fubo Sports Network,https://dnf08l6u6uxnz.cloudfront.net/v1/manifest/3722c60a815
 Red Bull TV,https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-644-WORBUSENFAST-LG_US/0748439e-cf23-41eb-a889-2342797e57e1/1.m3u8
 RACER Network,https://tv.garysclub.us.ci/live/ch_4e23cbbe/index.m3u8?key=4OwDdzmAB-20d_qe
 PFL,https://aka-live1050.delivery.roku.com/120da388-708f-4b8f-b4f4-8d564c348eb1/t2-origin/out/v1/live_1080.m3u8
-UK: UFC Fight,http://live.iptvtotaal.com:8000/039297388/686957770/158436
+UFC,https://pb-ljudrmfw5j68n.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ljudrmfw5j68n/c7814586-4816-4f0b-b536-3b53bc1e9874/0.m3u8
+UFC Fight,http://live.iptvtotaal.com:8000/039297388/686957770/158436
 ESPN,http://live.iptvtotaal.com:8000/039297388/686957770/29753
 Sky Sport 1 DE,https://tv.garysclub.us.ci/live/ch_2d9c73e4/index.m3u8?key=PKY7IRuiDbDml5wf
 Sky Sports Football UK,http://live.iptvtotaal.com:8000/039297388/686957770/203429
