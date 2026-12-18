@@ -12,81 +12,47 @@ https://cdn.qd.je/163189/fhzx
 #EXTINF:-1 group-title="南央视",凤凰香港
 https://cdn.qd.je/163189/fhhk
 #EXTINF:-1 group-title="南央视",CCTV-1综合
-http://1.192.242.60:8188/rtp/239.16.20.1:10010
+http://123.160.175.51:8800/rtp/239.16.20.1:10010
 #EXTINF:-1 group-title="南央视",CCTV-2财经
-http://1.192.242.60:8188/rtp/239.16.20.2:10020
+http://123.160.175.51:8800/rtp/239.16.20.2:10020
 #EXTINF:-1 group-title="南央视",CCTV-3综艺
-http://1.192.242.60:8188/rtp/239.16.20.3:10030
+http://123.160.175.51:8800/rtp/239.16.20.3:10030
 #EXTINF:-1 group-title="南央视",CCTV-4中文国际
-http://1.192.242.60:8188/rtp/239.16.20.4:10040
+http://123.160.175.51:8800/rtp/239.16.20.4:10040
 #EXTINF:-1 group-title="南央视",CCTV-5体育
-http://1.192.242.60:8188/rtp/239.16.20.53:10530
+http://123.160.175.51:8800/rtp/239.16.20.53:10530
 #EXTINF:-1 group-title="南央视",CCTV-5+体育赛事
-http://1.192.242.60:8188/rtp/239.16.20.5:10050
+http://123.160.175.51:8800/rtp/239.16.20.5:10050
 #EXTINF:-1 group-title="南央视",CCTV-6电影
-http://1.192.242.60:8188/rtp/239.16.20.6:10060
+http://123.160.175.51:8800/rtp/239.16.20.6:10060
 #EXTINF:-1 group-title="南央视",CCTV-7国防军事
-http://1.192.242.60:8188/rtp/239.16.20.51:10510
+http://123.160.175.51:8800/rtp/239.16.20.51:10510
 #EXTINF:-1 group-title="南央视",CCTV-8电视剧
-http://1.192.242.60:8188/rtp/239.16.20.8:10080
+http://123.160.175.51:8800/rtp/239.16.20.8:10080
 #EXTINF:-1 group-title="南央视",CCTV-9纪录
-http://1.192.242.60:8188/rtp/239.16.20.9:10090
+http://123.160.175.51:8800/rtp/239.16.20.9:10090
 #EXTINF:-1 group-title="南央视",CCTV-10科教
-http://1.192.242.60:8188/rtp/239.16.20.10:10100
+http://123.160.175.51:8800/rtp/239.16.20.10:10100
 #EXTINF:-1 group-title="南央视",CCTV-11戏曲
-http://1.192.242.60:8188/rtp/239.16.20.11:10110
+http://123.160.175.51:8800/rtp/239.16.20.11:10110
 #EXTINF:-1 group-title="南央视",CCTV-12社会与法
-http://1.192.242.60:8188/rtp/239.16.20.12:10120
+http://123.160.175.51:8800/rtp/239.16.20.12:10120
 #EXTINF:-1 group-title="南央视",CCTV-13新闻
-http://1.192.242.60:8188/rtp/239.16.20.13:10130
+http://123.160.175.51:8800/rtp/239.16.20.13:10130
 #EXTINF:-1 group-title="南央视",CCTV-14少儿
-http://1.192.242.60:8188/rtp/239.16.20.14:10140
+http://123.160.175.51:8800/rtp/239.16.20.14:10140
 #EXTINF:-1 group-title="南央视",CCTV-15音乐
-http://1.192.242.60:8188/rtp/239.16.20.15:10150
+http://123.160.175.51:8800/rtp/239.16.20.15:10150
 #EXTINF:-1 group-title="南央视",CCTV-17农业农村
-http://1.192.242.60:8188/rtp/239.16.20.7:10070
-#EXTINF:-1 group-title="南央视",CCTV1综合
-http://bobohome.ignorelist.com:20247/migu?id=608807420.m3u8
-#EXTINF:-1 group-title="南央视",CCTV2财经
-http://bobohome.ignorelist.com:20247/migu?id=631780532.m3u8
-#EXTINF:-1 group-title="南央视",CCTV3综艺
-http://bobohome.ignorelist.com:20247/migu?id=624878271.m3u8
-#EXTINF:-1 group-title="南央视",CCTV4中文国际
-http://bobohome.ignorelist.com:20247/migu?id=631780421.m3u8
-#EXTINF:-1 group-title="南央视",CCTV5体育
-http://bobohome.ignorelist.com:20247/migu?id=641886683.m3u8
-#EXTINF:-1 group-title="南央视",CCTV5+体育赛事
-http://bobohome.ignorelist.com:20247/migu?id=641886773.m3u8
-#EXTINF:-1 group-title="南央视",CCTV6电影
-http://bobohome.ignorelist.com:20247/migu?id=624878396.m3u8
-#EXTINF:-1 group-title="南央视",CCTV7国防军事
-http://bobohome.ignorelist.com:20247/migu?id=673168121.m3u8
-#EXTINF:-1 group-title="南央视",CCTV8电视剧
-http://bobohome.ignorelist.com:20247/migu?id=624878356.m3u8
-#EXTINF:-1 group-title="南央视",CCTV9纪录
-http://bobohome.ignorelist.com:20247/migu?id=673168140.m3u8
-#EXTINF:-1 group-title="南央视",CCTV10科教
-http://bobohome.ignorelist.com:20247/migu?id=624878405.m3u8
-#EXTINF:-1 group-title="南央视",CCTV11戏曲
-http://bobohome.ignorelist.com:20247/migu?id=667987558.m3u8
-#EXTINF:-1 group-title="南央视",CCTV12社会与法
-http://bobohome.ignorelist.com:20247/migu?id=673168185.m3u8
-#EXTINF:-1 group-title="南央视",CCTV13新闻
-http://bobohome.ignorelist.com:20247/migu?id=608807423.m3u8
-#EXTINF:-1 group-title="南央视",CCTV14少儿
-http://bobohome.ignorelist.com:20247/migu?id=624878440.m3u8
-#EXTINF:-1 group-title="南央视",CCTV15音乐
-http://bobohome.ignorelist.com:20247/migu?id=673168223.m3u8
-#EXTINF:-1 group-title="南央视",CCTV17农业农村
-http://bobohome.ignorelist.com:20247/migu?id=673168256.m3u8
+http://123.160.175.51:8800/rtp/239.16.20.7:10070
 #EXTINF:-1 group-title="咪咕央视1",南宁新闻综合
 http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 #EXTINF:-1 group-title="咪咕央视1",南宁都市生活
 http://hls.nntv.cn/nnlive/WLSH_24.m3u8
 #EXTINF:-1 group-title="咪咕央视1",广西卫视
-http://1.192.242.60:8188/rtp/239.16.20.84:10840
+http://124.112.188.208:4022/rtp/238.1.78.70:6432
 #EXTINF:-1 group-title="咪咕央视1",湖南卫视
-http://1.192.242.60:8188/rtp/239.16.20.72:10720
+http://124.112.188.208:4022/rtp/238.1.78.160:7152
 #EXTINF:-1 group-title="咪咕央视1",凤凰资讯
 https://cdn.qd.je/163189/fhzx
 #EXTINF:-1 group-title="咪咕央视1",凤凰香港
@@ -524,39 +490,39 @@ http://89.187.179.148:826/1368/gXwiagaXda/117484
 #EXTINF:-1 group-title="咪咕体育",Peacock 10 (Not 24/7)
 http://89.187.179.148:826/1368/gXwiagaXda/117485
 #EXTINF:-1 group-title="北央视",CCTV-1综合
-http://1.192.242.60:8188/rtp/239.16.20.1:10010
+http://123.160.175.51:8800/rtp/239.16.20.1:10010
 #EXTINF:-1 group-title="北央视",CCTV-2财经
-http://1.192.242.60:8188/rtp/239.16.20.2:10020
+http://123.160.175.51:8800/rtp/239.16.20.2:10020
 #EXTINF:-1 group-title="北央视",CCTV-3综艺
-http://1.192.242.60:8188/rtp/239.16.20.3:10030
+http://123.160.175.51:8800/rtp/239.16.20.3:10030
 #EXTINF:-1 group-title="北央视",CCTV-4中文国际
-http://1.192.242.60:8188/rtp/239.16.20.4:10040
+http://123.160.175.51:8800/rtp/239.16.20.4:10040
 #EXTINF:-1 group-title="北央视",CCTV-5体育
-http://1.192.242.60:8188/rtp/239.16.20.53:10530
+http://123.160.175.51:8800/rtp/239.16.20.53:10530
 #EXTINF:-1 group-title="北央视",CCTV-5+体育赛事
-http://1.192.242.60:8188/rtp/239.16.20.5:10050
+http://123.160.175.51:8800/rtp/239.16.20.5:10050
 #EXTINF:-1 group-title="北央视",CCTV-6电影
-http://1.192.242.60:8188/rtp/239.16.20.6:10060
+http://123.160.175.51:8800/rtp/239.16.20.6:10060
 #EXTINF:-1 group-title="北央视",CCTV-7国防军事
-http://1.192.242.60:8188/rtp/239.16.20.51:10510
+http://123.160.175.51:8800/rtp/239.16.20.51:10510
 #EXTINF:-1 group-title="北央视",CCTV-8电视剧
-http://1.192.242.60:8188/rtp/239.16.20.8:10080
+http://123.160.175.51:8800/rtp/239.16.20.8:10080
 #EXTINF:-1 group-title="北央视",CCTV-9纪录
-http://1.192.242.60:8188/rtp/239.16.20.9:10090
+http://123.160.175.51:8800/rtp/239.16.20.9:10090
 #EXTINF:-1 group-title="北央视",CCTV-10科教
-http://1.192.242.60:8188/rtp/239.16.20.10:10100
+http://123.160.175.51:8800/rtp/239.16.20.10:10100
 #EXTINF:-1 group-title="北央视",CCTV-11戏曲
-http://1.192.242.60:8188/rtp/239.16.20.11:10110
+http://123.160.175.51:8800/rtp/239.16.20.11:10110
 #EXTINF:-1 group-title="北央视",CCTV-12社会与法
-http://1.192.242.60:8188/rtp/239.16.20.12:10120
+http://123.160.175.51:8800/rtp/239.16.20.12:10120
 #EXTINF:-1 group-title="北央视",CCTV-13新闻
-http://1.192.242.60:8188/rtp/239.16.20.13:10130
+http://123.160.175.51:8800/rtp/239.16.20.13:10130
 #EXTINF:-1 group-title="北央视",CCTV-14少儿
-http://1.192.242.60:8188/rtp/239.16.20.14:10140
+http://123.160.175.51:8800/rtp/239.16.20.14:10140
 #EXTINF:-1 group-title="北央视",CCTV-15音乐
-http://1.192.242.60:8188/rtp/239.16.20.15:10150
+http://123.160.175.51:8800/rtp/239.16.20.15:10150
 #EXTINF:-1 group-title="北央视",CCTV-17农业农村
-http://1.192.242.60:8188/rtp/239.16.20.7:10070
+http://123.160.175.51:8800/rtp/239.16.20.7:10070
 #EXTINF:-1 group-title="东央视",CCTV-1综合
 http://124.112.188.208:4022/rtp/238.1.78.166:7200
 #EXTINF:-1 group-title="东央视",CCTV-2财经
