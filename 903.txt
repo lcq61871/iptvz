@@ -77,6 +77,7 @@ CCTV-高尔夫网球D,http://104.152.209.49:8181/720p/gefwq.m3u8
 无线新闻台,https://cdn.qd.je/163189/wxxw
 澳视澳门,https://cdn.qd.je/163189/asam
 千禧经典台,https://cdn.qd.je/163189/tvbc
+TVB亚洲武侠,http://cdn5.163189.xyz/163189/yzwx
 东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
 华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
