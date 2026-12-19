@@ -12,39 +12,39 @@ https://cdn.qd.je/163189/fhzx
 #EXTINF:-1 group-title="南央视",凤凰香港
 https://cdn.qd.je/163189/fhhk
 #EXTINF:-1 group-title="南央视",CCTV-1综合
-http://123.160.175.51:8800/rtp/239.16.20.1:10010
+http://1.192.242.60:8188/rtp/239.16.20.1:10010
 #EXTINF:-1 group-title="南央视",CCTV-2财经
-http://123.160.175.51:8800/rtp/239.16.20.2:10020
+http://1.192.242.60:8188/rtp/239.16.20.2:10020
 #EXTINF:-1 group-title="南央视",CCTV-3综艺
-http://123.160.175.51:8800/rtp/239.16.20.3:10030
+http://1.192.242.60:8188/rtp/239.16.20.3:10030
 #EXTINF:-1 group-title="南央视",CCTV-4中文国际
-http://123.160.175.51:8800/rtp/239.16.20.4:10040
+http://1.192.242.60:8188/rtp/239.16.20.4:10040
 #EXTINF:-1 group-title="南央视",CCTV-5体育
-http://123.160.175.51:8800/rtp/239.16.20.53:10530
+http://1.192.242.60:8188/rtp/239.16.20.53:10530
 #EXTINF:-1 group-title="南央视",CCTV-5+体育赛事
-http://123.160.175.51:8800/rtp/239.16.20.5:10050
+http://1.192.242.60:8188/rtp/239.16.20.5:10050
 #EXTINF:-1 group-title="南央视",CCTV-6电影
-http://123.160.175.51:8800/rtp/239.16.20.6:10060
+http://1.192.242.60:8188/rtp/239.16.20.6:10060
 #EXTINF:-1 group-title="南央视",CCTV-7国防军事
-http://123.160.175.51:8800/rtp/239.16.20.51:10510
+http://1.192.242.60:8188/rtp/239.16.20.51:10510
 #EXTINF:-1 group-title="南央视",CCTV-8电视剧
-http://123.160.175.51:8800/rtp/239.16.20.8:10080
+http://1.192.242.60:8188/rtp/239.16.20.8:10080
 #EXTINF:-1 group-title="南央视",CCTV-9纪录
-http://123.160.175.51:8800/rtp/239.16.20.9:10090
+http://1.192.242.60:8188/rtp/239.16.20.9:10090
 #EXTINF:-1 group-title="南央视",CCTV-10科教
-http://123.160.175.51:8800/rtp/239.16.20.10:10100
+http://1.192.242.60:8188/rtp/239.16.20.10:10100
 #EXTINF:-1 group-title="南央视",CCTV-11戏曲
-http://123.160.175.51:8800/rtp/239.16.20.11:10110
+http://1.192.242.60:8188/rtp/239.16.20.11:10110
 #EXTINF:-1 group-title="南央视",CCTV-12社会与法
-http://123.160.175.51:8800/rtp/239.16.20.12:10120
+http://1.192.242.60:8188/rtp/239.16.20.12:10120
 #EXTINF:-1 group-title="南央视",CCTV-13新闻
-http://123.160.175.51:8800/rtp/239.16.20.13:10130
+http://1.192.242.60:8188/rtp/239.16.20.13:10130
 #EXTINF:-1 group-title="南央视",CCTV-14少儿
-http://123.160.175.51:8800/rtp/239.16.20.14:10140
+http://1.192.242.60:8188/rtp/239.16.20.14:10140
 #EXTINF:-1 group-title="南央视",CCTV-15音乐
-http://123.160.175.51:8800/rtp/239.16.20.15:10150
+http://1.192.242.60:8188/rtp/239.16.20.15:10150
 #EXTINF:-1 group-title="南央视",CCTV-17农业农村
-http://123.160.175.51:8800/rtp/239.16.20.7:10070
+http://1.192.242.60:8188/rtp/239.16.20.7:10070
 #EXTINF:-1 group-title="咪咕央视1",南宁新闻综合
 http://hls.nntv.cn/nnlive/XWZH_24.m3u8
 #EXTINF:-1 group-title="咪咕央视1",南宁都市生活
@@ -151,10 +151,6 @@ https://ds2c506obo7m8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da6
 https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/3e088b25-3e79-4f34-bbdf-afbcd40497f3/4.m3u8
 #EXTINF:-1 group-title="🌏港澳台美",Love Nature 4K
 https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
-#EXTINF:-1 group-title="🌏港澳台美",Vevo Country Rewind
-https://dtpafgv4jlncv.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6k5baoy1yrsnr/3eb699d0-3ebd-40b2-8035-281eabd6ae44/3.m3u8
-#EXTINF:-1 group-title="🌏港澳台美",NOW 90s00s UK
-https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-samsunggb/cb493e4f7b746f8792993f6cd3f740a0d10c638154128b4830e00dcb2990005c9bbce1db8a12b13c03d85cce1f6e7d505d79cb12ce1b5899d87ea3417c7a136d8ae9f23b85cc755ce0a3566e35b679194ffd0805c85e2b46f4c556488934be7c4534ed0a65597bcd9e01ef290f909f0b8f76378bb3dd7f396d390ec90c1fbcbf5ba0f8ff5e43ca78a1b34e4a967b14e79f4a9bd219a681d50d9f5ed724f2428094f28fda43d4859137af04b76e7a32457c9d933797c059c4b2f00f22ac420162030f9ec9f4ff4a2fc8434d488a92a1d47ecb32fcae00b54f078f1dc20fee5e8b6fb947a6f15e9fa9b4d2434837d6aa310d3c81d590b5df1a1e9c4fd5bfb3a1191098f2073646d97de72c2a35958fa77eeed834a6861cab954438259aef2ff69cb690a1a48e758f31d8cefa9f4f2f24081f36a56291ae5ff207fa65f2be79485d4957e3995ad496d82c53082ed6b261be6b73387016e1a56c0ef922766fe669cd5e012cff206d68e03e8be2560ea7077a48b1a0992258ae4deeac24b586d6e01432b6dfbd22b50fbdf062d687816c9698198291d255c776cfb82bfa5ead7a16e248e1c1c3e2764623e4feceffc75c02ca587d5d2184f8ee7c978f8f7c5346811b11697a141881179647eb401850609945939b007ad3527a6dfef16b141a4d86d8bd84b0d3c86fbc6b9c9aae6e61680f23f5182d1243fffacd55f4334e3e5d5883046b0afd245250e598ccaac8d43780cc2afa76325450c4f61653001d26305dd5c33ea52b88f92ab095ce53dbfccd4315f75b8d3550cf80923c82aeeba168009fad5b1c1de7f02fd77c20c257996bbfdb7edcbf42155e5b644dd18540f04fb3becc274a138d65fc656d3972248bbb7e48bbc1f8f8cdd201a9/6/1920x1080_4787200/index.m3u8
 #EXTINF:-1 group-title="🌏港澳台美",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",CCTV5体育
@@ -168,17 +164,19 @@ http://104.152.209.49:8181/720p/cctv5p.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",Super Tennis IT
 https://d2bbbc1corbwv1.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bllikk0toovuo/e25701ce-93e9-48c7-b6cb-291d9373a50f/2.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",Tennis Channel
-https://tv.garysclub.us.ci/live/ch_1602d9cf/index.m3u8?key=kl6wknvF6PzMW-Uj
-#EXTINF:-1 group-title="🏟️体育赛事",Tennis Channel
-http://live.iptvtotaal.com:8000/039297388/686957770/158416
+https://tgbot-sub.sharewithyou.dpdns.org/live/FhScNnJGkF5TwolaZwIsmJv9HuGZhjnWLOugD92LTFpI3YDeIjzAdEDThdgoMlxYaJ09KBklnRn0Uuf4Bk4NSC17rdExoM3tbvhqNaJbOwZauI9KjZHxThTnMONa8PCr-t7Zx2FcM6WhQWaJYsDK0Fwy5AXlItGjYA-Z4PBLA942pWrYE6gSSkIfJ7iphYZ6kWHvDZ8M9aTGdTavgiW4Nk17GMn2HsXMEvcEWjgMBOzYKfivNzfGPqMF4fn4NNo_bcVGQUUcTo0ardpc8uIMquvsIzWG5RZXDAjH_n9UlcWi0J0CUooBMzqtbG2rfVDlJQ.m3u8?u=7985545243
 #EXTINF:-1 group-title="🏟️体育赛事",Tennis Channel 2
-https://tv.garysclub.us.ci/live/ch_d114d793/index.m3u8?key=Vk4NoNlKl2S9D095
+https://tgbot-sub.sharewithyou.dpdns.org/live/8ht40P4vY8g6XP5xy5Ipo0VqFWX764yLFhY1jez8Q_Lsym8x_lf7QnPG0oedozkU2VL1igprHxoT9Xgq-rtP-ansYCKQox5YAzmM8TfrV-O6a0hstxKY27ijrl6LbZn6RAoKG6psGef1_FEhOxI7JCwta7lJrfNT-y4QiAvaKImm4tBhhKUrbmB7ECF4I7vkEPXv3YfPMUX1g3bZX8arMYUYfDR12PJbIobH3p85jcgc45h8NJ4v5Q1WRsTglq_rb8I1gUNBW53WQ9r_C7ZfDW2dCutM5k5g_NkmkYtqvAtAlg_ZfdZHuAEfT0iiembfOltSbHUqRy-_.m3u8?u=7985545243
 #EXTINF:-1 group-title="🏟️体育赛事",Sky Sports Tennis UK
-http://live.iptvtotaal.com:8000/039297388/686957770/203453
+https://tgbot-sub.sharewithyou.dpdns.org/live/MCJmMXQpI-fgG8skboc4kyUwqAWsRo7Nl7iQYiQtkFQhZv0V-PdH3O1Uema402nNbvI13zs7rSvcV63pFNPkOdDQ-SAb1jh6RoehyPiXTOHsnciuQ7PdX_2iNXZLXjc9uk5AeunN1aLhH8MXtefD03Z6y9vk_-p8VnU5vgl-z845o8I2gR1C0bByOaDoDRZj3T2nS1kw8gDg_8hq8Hdzdpsqqb1NMu8tnNAPgwgonEP0CXeRfpvpMkGpFBYdAjuIFHvth--Xa3OaSOHYxffvwAYyjnvJNu3WkAaTsTAxeuI-ZiRZJ6BHkvdoEVYt2sqX.m3u8?u=7985545243
 #EXTINF:-1 group-title="🏟️体育赛事",F1 TV
 https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg12058-c15medianetworkslimitedfast-formula1tv-lgus/cb553d1e7f6c678a93d43e61d4ef41a4da2427fc087a8d6933fb4b926bc10f41f8eda29ab30fb02b04940fa73f4e380d4d1a9a4ace0362d7b66aa9515b7d121b9d81a20a99d94e5cd58d5d5173f7651b52f91016d6354b59f1dd3724c97db9700e16a82e6b553982f449de2e109add5f947e2d88b3dd7f39635a4ffc0c0bb4e207bcfae25a5bdb6ab3a51e4f9d2b44b6d640d4821ab882c95a9f15866bf9409bc6edda8643d0d29966af06ba305f025617f1817d80875ab2ca881b51f61713613a65d49ec980245087435012faeac5bb69fa1acafb4beb0c0c9a30a870a605a44f862c9abb0dcac2badb510f3da1d2526222adeaa48ff74743d708c086cceb5a5fbcc9395763ec41e5785152fbfccf07cac01a83b83797ad1b7652a9aa66b4a89cb7dd89b010ec4facc6f08b734b5e116268e2668baa50816ab717a9ca006f5b4954bf995aca95dc5024103fecee65f3372b8be4a8acf13d1ee4542600a90ab75a017f8230696aec2efc973d678c5465ef5806df7d03a961d98701d48cfed85c4bdfb8c646ec21fab478b49c6692581d6458cb98415e415f33d4e16802246ac649e8a1ad8b123224c2c4f0a4b2395f063d041c058de39517f1ebfb003b37fc09650a1b1113854ad779cf135d0f3ccc0bc1a07b04ef681a0cd697006e6e43a4ed84b3abeb9005df11d2cbee772e2b4975b821162f61ddc4e23390036a4e4a62b62a56709428747fb0eaa38898847d808977ba2a6b0262c6e9652f633e485639a4a05afe68c3b02484c1b136a7ee89010b842cb30f1193d5ae009287bae67f3faf84763442aa8966af1d2cc3049a2f8dc479dbb5411f0c393227a8e36fdb7a8ff6b9e214ae159d6a3e249112d09de7a0986f50e6855323367b397d15695f0a2d87eeec542546b6f84d8a5ce2f81bbd4346343a53df86722aec9a4c28bd0759459181efb48ce62f3ffd4bd048931d69ca56093dafc83dfc8ab1f6f3831d396ab28d8f698d88aba4f3ffee1b247906579ac54c1b7bd93282eb6d84963151dbb4b9e5b016fff449a8d9fed41bd77ecdfeb207ba9599bec863164a5f448eb99d983afaccc7c12619a12003178e9eecb444f6dfae0e7beb2780cf673ce856f63ab8283eff6c6b38c419537fb4ea9c2e600a61aa900711cd36ae233332d2c5886d3ac8cc35422cf180da0056850412e5080b2ffc3cb2aabe6a66efa81c1359b64b2e826381c499715871eebd5565124d5d45368015637bad7e4bb50abee1d5b46a0b8715c55a6ce837fc9417ef8924dadee8bfeee9316ea2b72b13f104e842f900c6cb80f53deb0235f926c15432e88f9ccdc9eac6a5c6904b094fd817cd7ba71cfee99ad14d746d2b8e306a1f17ab6784616f749bcb52c6a23f09a7ceed0fc67c39660a063fc21cfed155677663b1a41ab9d879697d6320e2a157e7f3d5b1ca5bfc11573123955e54f2e3ab6751e554ccfbf3/10/1920x1080_5287612/index.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",Sky Sport F1 DE
 http://live.iptvtotaal.com:8000/039297388/686957770/157760
+#EXTINF:-1 group-title="🏟️体育赛事",NBA TV
+https://tgbot-sub.sharewithyou.dpdns.org/live/AyUX8apdZn2aicxGfuFl4J8H1AZ5G3cFHnbpndP73ETGoHcmNsL_2VqR6B4vEvBbfwXOzMFbz6hrtvzp8GXF87XfrKjNj2Q7DkQzQqONI6TiSke4lHuEXenskzG9gSbI4gSCalvCf-6aG6ikLoP6LIpwd3cKzY3DZRULCAK70dpc_UYfBDjCwHSczULO68sf4_nbxDBy6eMUsey3vmT3JXaCJRexe9yjh8A3qwDQydNHbxLqyj-ej7yinvuhuYMYgk-93Vj3EWHEmjIk7KfKXS72kRVgDwzEnjhqG7JO-1IU32A_6QwcqD8.m3u8?u=7985545243
+#EXTINF:-1 group-title="🏟️体育赛事",NBA TV
+http://xy8t.com:8080/yBcTEdKg/eCAFe8baBep9REW/460
 #EXTINF:-1 group-title="🏟️体育赛事",DAZN Ringside
 https://amg00451-dazn-daznringside-lgus-2f6xc.amagi.tv/ts-us-w2-n2/playlist/amg00451-dazn-daznringside-lgus/cb573d18796c648b92d43b67cef94982847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258ae714cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f9e70f11db69f7b6014bc32e45fa83439fd501b3d6805a83118473a41398c7f0dad218808c80599706e627475c276b90837c9ec856b3a8f50354a7550d703776c39cbedf6519bb1d31369ffecfac2bf312dafb42eb050c972dac72de42e00cab0db4af48a3a6c9b828240282e7705c7ddc8fc98bff267db96bfaa9ecaf1c16f4cd305d71e04efd1d0619bbd8f64efca97897b230cbb0661337d482409791c0e485d5b66eb216f79db5f253434a704a06834bab9968cf30cd7ddaa1794c6769619bb376e1b9ed67004772dcc334b8121faa959f82cd093ede611f289b0aa860314dfe134948c409c6bb1040a6112fa16f7e9137348451b2bf28e5b5d8ea0828b0d0d3308f05818e2df6c630964e13773196dc18621f3017bcef621e7e6fca40f3c0c3fb727b6c869df6c8e9760f34102d7731d1908d179a8ad3671410c021410a112b3eb025eb33a46a22012ada50d2bc197a840b245f8acd55667b5ca6f79fa0aaf3f71ef615bccef92a613a4973ae270a346bc6a4812b8d5225455b6db030577792357f77d8b9f4bfe4ea02cf9877e43c67026ac6f51e457b3f190831bfb55efe7dc7ac349da6901da6818c1656cb3db311069bc2cf65f7e3f3a82562ab8b672958a1f615f65a02e92a8e55e2be71dca31b0409324444c787508d31d3b3a1e61baa138f7a2d5ac65d86c696d9be6752f4df4d3a2507277e15354d022396f9f0595a3886d326e24ea8ef50bf4b57363248da870c2cf6821927b81048498685f4a682ee263cf734841faf6107b519043e93aa528eb89bc3c7dd143e6bd8b2b802b2a78995d5c6cf541261060bb2e77e6a43e116d5b15d91c77b7deb9ac5f0db1cf11f860e8ea58b749b56cdcab81de0858eeee97e015f594e8eaf9d962fee8f35758952ed6c0e21a1d0909e0dfadeaf497fee4df2f76f04c8055979f999c65eb241d3e73d39a984664cdb6020d892944c75f30788151c49c3f4bc5c23a5ac6745cef0ef952469ce6d35e1494760de0d90e59e4f1f2b388e622b8b2a019e7e87c9a33131af61f914420702011708c2411e568ce4a5ce68d0b6bacb180d810c880e2cbe398bcb44b3b005ede78e93fca050edc086906ee1b89559c983b73de2d7f750e6428a22ff3b64b4d6dfff87c2c6beddd01c53225b25f106e57980cfa59d74495f348e4f737d21f219cc1c1a13baf0159bf7033cdd9eca0acd50001e420c669b50febd05584926bee37fb6d47e2d3c3f67a69050f75b9f6d3fa97b3bfd1666191a477544a19cc2529e0ad465bef95c4fb4d6e0ec76a9fc718edcb5e7bc481acb1d731d1fd7e4d9e3a52b5fcb9d84953a7f92ab34e56212171fc28bf2096bb8864e45dfad8273b7b919f73b3e1860df89ee7f8d488b3cee5048c979b6db487ec699132431e66ec19e9320709f2eb5626ef1f1045c3dabc577ae157ad12cff31/171/1920x1080_5903040/index.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",MotoGP Channel
@@ -192,13 +190,13 @@ https://tv.garysclub.us.ci/live/ch_4e23cbbe/index.m3u8?key=4OwDdzmAB-20d_qe
 #EXTINF:-1 group-title="🏟️体育赛事",PFL
 https://aka-live1050.delivery.roku.com/120da388-708f-4b8f-b4f4-8d564c348eb1/t2-origin/out/v1/live_1080.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",UFC
+https://tgbot-sub.sharewithyou.dpdns.org/live/oQxPxWH1gyzZa5bq6NOSRrcxZdwLspUUWByl5ubomC_uJ0fcF5q6LrUe4Ik5KicZ2rO9i7ILIQQeKAlr2O0eO6aua5QbzCRqa_9rZElts63NM6H34mbkEuKhGc_DzVWpbicKWAd56v2o1kh45X-YBNumwm7MvZxLXGAal5iXtZnTApAMCGIhqHini0Ks9FHwa9C_WuBTNPYbRY6DFXi5VcVthxwxTBlIXQ4dWCnbMKKPFhKotfiz9GPKsShETDP5JRzx19K3KmLil69-wOw9fXuX5fQ2y4fJQiCjI_wadJuDiZcB-vOq8JlS9piSww2kGTwS-WmdOw6E_EOegDgZCL_-ckADVch6ubBwqYRdqQob_wTWfWiRWmK_z1F7Ay4L4U-7YGXfFpUCponsvuZwwgGUJAMvDZnQqg.m3u8?u=7985545243
+#EXTINF:-1 group-title="🏟️体育赛事",UFC
 https://pb-ljudrmfw5j68n.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ljudrmfw5j68n/c7814586-4816-4f0b-b536-3b53bc1e9874/0.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",UFC Fight
 http://live.iptvtotaal.com:8000/039297388/686957770/158436
 #EXTINF:-1 group-title="🏟️体育赛事",ESPN
 http://live.iptvtotaal.com:8000/039297388/686957770/29753
-#EXTINF:-1 group-title="🏟️体育赛事",Sky Sport 1 DE
-https://tv.garysclub.us.ci/live/ch_2d9c73e4/index.m3u8?key=PKY7IRuiDbDml5wf
 #EXTINF:-1 group-title="🏟️体育赛事",Sky Sports Football UK
 http://live.iptvtotaal.com:8000/039297388/686957770/203429
 #EXTINF:-1 group-title="咪咕体育",至臻视界4K
@@ -462,39 +460,39 @@ http://89.187.179.148:826/1368/gXwiagaXda/117484
 #EXTINF:-1 group-title="咪咕体育",Peacock 10 (Not 24/7)
 http://89.187.179.148:826/1368/gXwiagaXda/117485
 #EXTINF:-1 group-title="北央视",CCTV-1综合
-http://171.8.192.184:8800/rtp/239.16.20.1:10010
+http://1.192.242.60:8188/rtp/239.16.20.1:10010
 #EXTINF:-1 group-title="北央视",CCTV-2财经
-http://171.8.192.184:8800/rtp/239.16.20.2:10020
+http://1.192.242.60:8188/rtp/239.16.20.2:10020
 #EXTINF:-1 group-title="北央视",CCTV-3综艺
-http://171.8.192.184:8800/rtp/239.16.20.3:10030
+http://1.192.242.60:8188/rtp/239.16.20.3:10030
 #EXTINF:-1 group-title="北央视",CCTV-4中文国际
-http://171.8.192.184:8800/rtp/239.16.20.4:10040
+http://1.192.242.60:8188/rtp/239.16.20.4:10040
 #EXTINF:-1 group-title="北央视",CCTV-5体育
-http://171.8.192.184:8800/rtp/239.16.20.53:10530
+http://1.192.242.60:8188/rtp/239.16.20.53:10530
 #EXTINF:-1 group-title="北央视",CCTV-5+体育赛事
-http://171.8.192.184:8800/rtp/239.16.20.5:10050
+http://1.192.242.60:8188/rtp/239.16.20.5:10050
 #EXTINF:-1 group-title="北央视",CCTV-6电影
-http://171.8.192.184:8800/rtp/239.16.20.6:10060
+http://1.192.242.60:8188/rtp/239.16.20.6:10060
 #EXTINF:-1 group-title="北央视",CCTV-7国防军事
-http://171.8.192.184:8800/rtp/239.16.20.51:10510
+http://1.192.242.60:8188/rtp/239.16.20.51:10510
 #EXTINF:-1 group-title="北央视",CCTV-8电视剧
-http://171.8.192.184:8800/rtp/239.16.20.8:10080
+http://1.192.242.60:8188/rtp/239.16.20.8:10080
 #EXTINF:-1 group-title="北央视",CCTV-9纪录
-http://171.8.192.184:8800/rtp/239.16.20.9:10090
+http://1.192.242.60:8188/rtp/239.16.20.9:10090
 #EXTINF:-1 group-title="北央视",CCTV-10科教
-http://171.8.192.184:8800/rtp/239.16.20.10:10100
+http://1.192.242.60:8188/rtp/239.16.20.10:10100
 #EXTINF:-1 group-title="北央视",CCTV-11戏曲
-http://171.8.192.184:8800/rtp/239.16.20.11:10110
+http://1.192.242.60:8188/rtp/239.16.20.11:10110
 #EXTINF:-1 group-title="北央视",CCTV-12社会与法
-http://171.8.192.184:8800/rtp/239.16.20.12:10120
+http://1.192.242.60:8188/rtp/239.16.20.12:10120
 #EXTINF:-1 group-title="北央视",CCTV-13新闻
-http://171.8.192.184:8800/rtp/239.16.20.13:10130
+http://1.192.242.60:8188/rtp/239.16.20.13:10130
 #EXTINF:-1 group-title="北央视",CCTV-14少儿
-http://171.8.192.184:8800/rtp/239.16.20.14:10140
+http://1.192.242.60:8188/rtp/239.16.20.14:10140
 #EXTINF:-1 group-title="北央视",CCTV-15音乐
-http://171.8.192.184:8800/rtp/239.16.20.15:10150
+http://1.192.242.60:8188/rtp/239.16.20.15:10150
 #EXTINF:-1 group-title="北央视",CCTV-17农业农村
-http://171.8.192.184:8800/rtp/239.16.20.7:10070
+http://1.192.242.60:8188/rtp/239.16.20.7:10070
 #EXTINF:-1 group-title="东央视",CCTV-1综合
 http://124.112.188.208:4022/rtp/238.1.78.166:7200
 #EXTINF:-1 group-title="东央视",CCTV-2财经
