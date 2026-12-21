@@ -87,7 +87,8 @@ FashionTV FR,https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028
 CNN,https://ds2c506obo7m8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/eff167d7-fa70-46a6-a123-3408de90641d/0.m3u8
 NBC News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/3e088b25-3e79-4f34-bbdf-afbcd40497f3/4.m3u8
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
-MTV,http://23.237.104.106:8080/USA_MTV/index.m3u8
+MTV Classic,https://tgbot-sub.sharewithyou.dpdns.org/live/R7KYTq3N8ogFlupJ83FCz6Zitpl_O2h-kc6z9yqxkmIgOhpS0fhob1vJHQb6VD_SA7eJLlXDi8pEFh6X4i-WXF4nwtTvZpzxwyMCKYdXiGmums6wjmkcPWjuqRU85evtowtQR3jKIeWtcGaMK_YOsbUC9EjBkRttNLO-xd08yid37Z9RME7Ea6jMwoAEBTFszYKyGZcYChviTV1Qtx7RMXinVBobpecVf63MrlMnHkMEiwqBejSXy4T3Xwx5blWfq3KWP8aI2kAhRyYjAhCeRxB34D16TMDcLVrOarXbwc8LAdkXOdhKANgbjQ.m3u8?u=7985545243
+MTV,https://tgbot-sub.sharewithyou.dpdns.org/live/ZOtIFmir35mRYCQo2KiPWPfEm-x2Y0QVDiyzw-l9MF_Yre1pNdoMnbr95sL80CoAV5GT_ieR67h61l9oUE5w42hVuqVZGx92h6K00R_ybcqV6Pz6pmojcHJnGkkgRQBvfcU0SvbA4V2drdIb1sFAoPLJlRzgyR-Ht3T-Pw-IlMY2wglBQ5VrFqA2QtEbdQkaU7rLu4otE_CSXbafzCxGDwd-Nm_gzhFLY35_dpEbnXjx8i0bJck1cIwe1E8QN0iFz-V-5WLrW3-CAw78v29SQlfossKoBkVLJ77l6wL1AkyORDqY1YzO.m3u8?u=7985545243
 
 🏟️体育赛事,#genre#
 
@@ -116,6 +117,11 @@ UFC,https://pb-ljudrmfw5j68n.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5
 UFC Fight,http://live.iptvtotaal.com:8000/039297388/686957770/158436
 ESPN,http://live.iptvtotaal.com:8000/039297388/686957770/29753
 Sky Sports Football UK,http://live.iptvtotaal.com:8000/039297388/686957770/203429
+TNT Sports 1,http://events.waastudios.dpdns.org:8877/ch/b0c263f009316d80a6e7485bde3f8182/raw
+Eurosport 1,http://events.waastudios.dpdns.org:8877/ch/484f253ba230a47588f973130f1a6c18/raw
+Telemundo 51 Miami,http://events.waastudios.dpdns.org:8877/ch/2d0a718167fedd2793fa8b26919bf8d0/master.m3u8
+
+
 
 咪咕体育,#genre#
 
