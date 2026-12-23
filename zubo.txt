@@ -1,461 +1,706 @@
-湖北电信,#genre#
-湖北卫视,http://0/rtp/239.254.96.115:8664
-湖北公共新闻,http://0/rtp/239.69.1.40:9880
-湖北经视频道,http://0/rtp/239.69.1.41:9886
-湖北综合频道,http://0/rtp/239.69.1.42:9892
-湖北垄上频道,http://0/rtp/239.69.1.43:9898
-湖北影视频道,http://0/rtp/239.69.1.204:10866
-湖北生活频道,http://0/rtp/239.69.1.205:10872
-湖北教育频道,http://0/rtp/239.69.1.206:10878
-武汉新闻综合,http://0/rtp/239.69.1.145:10506
-武汉电视剧,http://0/rtp/239.69.1.146:10512
-武汉科技生活,http://0/rtp/239.69.1.251:11148
-武汉文体频道,http://0/rtp/239.69.1.147:10518
-武汉教育频道,http://0/rtp/239.69.1.60:9994
-阳新综合,http://0/rtp/239.69.1.34:9844
-房县综合,http://0/rtp/239.69.1.192:10794
-蔡甸综合,http://0/rtp/239.69.1.245:11112
-CCTV-1综合,http://0/rtp/239.254.96.96:8550
-CCTV-2财经,http://0/rtp/239.69.1.102:10250
-CCTV-3综艺,http://0/rtp/239.69.1.122:10370
-CCTV-4中文国际,http://0/rtp/239.69.1.138:10466
-CCTV-5体育,http://0/rtp/239.69.1.123:10376
-CCTV-6电影,http://0/rtp/239.69.1.124:10382
-CCTV-7国防军事,http://0/rtp/239.69.1.103:10256
-CCTV-8电视剧,http://0/rtp/239.69.1.125:10388
-CCTV-9纪录,http://0/rtp/239.69.1.104:10262
-CCTV-10科教,http://0/rtp/239.69.1.105:10268
-CCTV-11戏曲,http://0/rtp/239.69.1.154:10560
-CCTV-12社会与法,http://0/rtp/239.69.1.106:10274
-CCTV-13新闻,http://0/rtp/239.254.96.161:9040
-CCTV-14少儿,http://0/rtp/239.69.1.107:10280
-CCTV-15音乐,http://0/rtp/239.69.1.155:10566
-CCTV-16奥林匹克,http://0/rtp/239.69.1.247:11124
-CCTV-16奥林匹克4K,http://0/rtp/239.69.1.249:11136
-CCTV-17农业农村,http://0/rtp/239.69.1.152:10548
-CCTV-5+体育赛事,http://0/rtp/239.254.96.234:9484
-CCTV 4K,http://0/rtp/239.69.1.12:9712
-CHC-影迷电影,http://0/rtp/239.69.1.241:11088
-CHC-动作电影,http://0/rtp/239.69.1.242:11094
-CHC-家庭影院,http://0/rtp/239.69.1.243:11100
-CCTV-第一剧场,http://0/rtp/239.69.1.74:10084
-CCTV-兵器科技,http://0/rtp/239.69.1.79:10114
-CCTV-风云足球,http://0/rtp/239.69.1.81:10126
-CCTV-高尔夫网球,http://0/rtp/239.69.1.83:10138
-CCTV-世界地理,http://0/rtp/239.69.1.91:10186
-CCTV-央视台球,http://0/rtp/239.69.1.98:10224
-CCTV-4中文国际 欧洲,http://0/rtp/239.69.1.231:11028
-CCTV-4中文国际 美洲,http://0/rtp/239.69.1.232:11034
-河北卫视,http://0/rtp/239.254.96.113:9616
-深圳卫视,http://0/rtp/239.254.96.137:8896
-湖南卫视,http://0/rtp/239.254.96.139:8908
-广东卫视,http://0/rtp/239.254.96.140:8914
-北京卫视,http://0/rtp/239.254.96.141:8920
-东方卫视,http://0/rtp/239.254.96.142:8926
-浙江卫视,http://0/rtp/239.254.96.143:8932
-江苏卫视,http://0/rtp/239.254.96.144:8938
-天津卫视,http://0/rtp/239.69.1.68:10048
-山东卫视,http://0/rtp/239.69.1.69:10054
-安徽卫视,http://0/rtp/239.69.1.70:10060
-辽宁卫视,http://0/rtp/239.69.1.71:10066
-东南卫视,http://0/rtp/239.69.1.108:10286
-江西卫视,http://0/rtp/239.69.1.126:10394
-重庆卫视,http://0/rtp/239.69.1.149:10530
-贵州卫视,http://0/rtp/239.69.1.150:10536
-海南卫视,http://0/rtp/239.69.1.151:10542
-河南卫视,http://0/rtp/239.69.1.168:10644
-四川卫视,http://0/rtp/239.69.1.169:10650
-广西卫视,http://0/rtp/239.69.1.191:10788
-吉林卫视,http://0/rtp/239.69.1.212:10914
-黑龙江卫视,http://0/rtp/239.254.96.138:8902
-湖南金鹰纪实,http://0/rtp/239.69.1.109:10292
-湖南金鹰卡通,http://0/rtp/239.69.1.248:11130
-湖南快乐垂钓,http://0/rtp/239.69.1.142:10488
-湖南茶频道,http://0/rtp/239.69.1.144:10500
-BRTV卡酷少儿,http://0/rtp/239.69.1.193:10800
-河南梨园频道,http://0/rtp/239.69.1.33:9838
-河南武术世界,http://0/rtp/239.69.1.47:9922
-CETV1,http://0/rtp/239.69.1.110:10298
-CGTN记录片,http://0/rtp/239.69.1.233:11040
-CGTN西班牙语,http://0/rtp/239.69.1.234:11046
-CGTN法语,http://0/rtp/239.69.1.235:11052
-浙江电信,#genre#
-浙江卫视,http://0/udp/233.50.201.100:5140
-浙江钱江,http://0/udp/233.50.201.132:5140
-浙江经济,http://0/udp/233.50.201.133:5140
-浙江教育,http://0/udp/233.50.201.134:5140
-浙江民生,http://0/udp/233.50.201.136:5140
-浙江新闻,http://0/udp/233.50.201.137:5140
-浙江少儿,http://0/udp/233.50.201.138:5140
-之江纪录,http://0/udp/233.50.202.25:5140
-凤凰中文,http://0/udp/233.50.200.191:5140
-凤凰资讯,http://0/udp/233.50.200.192:5140
-CCTV-1综合,http://0/udp/233.50.200.130:5140
-CCTV-2财经,http://0/udp/233.50.200.25:5140
-CCTV-3综艺,http://0/udp/233.50.201.196:5140
-CCTV-4中文国际,http://0/udp/233.50.200.101:5140
-CCTV-5体育,http://0/udp/233.50.201.197:5140
-CCTV-6电影,http://0/udp/233.50.201.198:5140
-CCTV-7国防军事,http://0/udp/233.50.200.24:5140
-CCTV-8电视剧,http://0/udp/233.50.201.199:5140
-CCTV-9纪录,http://0/udp/233.50.201.121:5140
-CCTV-10科教,http://0/udp/233.50.201.122:5140
-CCTV-12社会与法,http://0/udp/233.50.201.123:5140
-CCTV-13新闻,http://0/udp/233.50.201.246:5140
-CCTV-14少儿,http://0/udp/233.50.201.124:5140
-CCTV-16奥林匹克,http://0/udp/233.50.201.192:5140
-CCTV-16奥林匹克4K,http://0/udp/233.50.201.63:5140
-CCTV-17农业农村,http://0/udp/233.50.200.113:5140
-CCTV-5+体育赛事,http://0/udp/233.50.201.220:5140
-湖南卫视,http://0/udp/233.50.201.103:5140
-江苏卫视,http://0/udp/233.50.201.106:5140
-东方卫视,http://0/udp/233.50.201.125:5140
-湖北卫视,http://0/udp/233.50.201.114:5140
-广东卫视,http://0/udp/233.50.201.102:5140
-北京卫视,http://0/udp/233.50.201.107:5140
-深圳卫视,http://0/udp/233.50.201.101:5140
-天津卫视,http://0/udp/233.50.201.104:5140
-河北卫视,http://0/udp/233.50.201.140:5140
-安徽卫视,http://0/udp/233.50.201.113:5140
-重庆卫视,http://0/udp/233.50.200.114:5140
-云南卫视,http://0/udp/233.50.200.115:5140
-四川卫视,http://0/udp/233.50.201.139:5140
-江西卫视,http://0/udp/233.50.201.145:5140
-黑龙江卫视,http://0/udp/233.50.201.115:5140
-山东卫视,http://0/udp/233.50.201.105:5140
-辽宁卫视,http://0/udp/233.50.201.141:5140
-贵州卫视,http://0/udp/233.50.201.142:5140
-河南卫视,http://0/udp/233.50.201.144:5140
-东南卫视,http://0/udp/233.50.201.146:5140
-CETV-4,http://0/udp/233.50.200.162:5140
-杭州综合,http://0/udp/233.50.201.173:5140
-杭州明珠,http://0/udp/233.50.201.174:5140
-杭州生活,http://0/udp/233.50.201.175:5140
-杭州影视,http://0/udp/233.50.201.176:5140
-杭州青少,http://0/udp/233.50.201.177:5140
-杭州导视,http://0/udp/233.50.201.182:5140
-宁波新闻综合,http://0/udp/233.50.201.168:5140
-宁波生活频道,http://0/udp/233.50.201.178:5140
-宁波文体频道,http://0/udp/233.50.201.179:5140
-宁波影视频道,http://0/udp/233.50.201.180:5140
-温州新闻综合,http://0/udp/233.50.201.87:5140
-绍兴新闻综合,http://0/udp/233.50.201.156:5140
-衢州新闻综合,http://0/udp/233.50.202.11:5140
-衢州公共频道,http://0/udp/233.50.202.12:5140
-上海都市剧场,http://0/udp/233.50.201.190:5140
-上海欢笑剧场,http://0/udp/233.50.201.189:5140
-上海动漫秀场,http://0/udp/233.50.201.184:5140
-上海游戏风云,http://0/udp/233.50.201.183:5140
-上海生活时尚,http://0/udp/233.50.201.187:5140
-上海法治天地,http://0/udp/233.50.201.191:5140
-上海第一财经,http://0/udp/233.50.200.125:5140
-上海乐游纪实,http://0/udp/233.50.201.185:5140
-上海金色学堂,http://0/udp/233.50.201.186:5140
-湖南快乐垂钓,http://0/udp/233.50.201.109:5140
-湖南茶频道,http://0/udp/233.50.201.188:5140
-晴彩竞技,http://0/udp/233.50.202.26:5140
-晴彩篮球,http://0/udp/233.50.202.27:5140
-晴彩羽毛球,http://0/udp/233.50.202.28:5140
-晴彩广场舞,http://0/udp/233.50.202.29:5140
-轮播频道1,http://0/udp/233.50.201.116:5140
-轮播频道2,http://0/udp/233.50.201.117:5140
-中国蓝直播,http://0/udp/233.50.201.108:5140
-湖州新闻,http://0/udp/233.50.201.158:5140
-金华新闻,http://0/udp/233.50.201.161:5140
-丽水新闻,http://0/udp/233.50.201.162:5140
-嘉兴新闻,http://0/udp/233.50.201.163:5140
-桐乡新闻,http://0/udp/233.50.201.169:5140
-江苏电信,#genre#
-CCTV4k 超高清50P[3840x2160],http://0/udp/239.77.0.174:5146
-CCTV4k 超高清[3840x2160],http://0/udp/239.77.0.194:5146
-CCTV4k 超高清[3840x2160],http://0/udp/239.77.1.180:5146
-广东综艺 宽色域AVS2(4k) (AVS2),http://0/udp/239.77.0.252:5146
-广东4k超高清[3840x2160],http://0/udp/239.77.0.244:5146
-广东4k超高清[3840x2160],http://0/udp/239.77.0.245:5146
-广东4k超高清[3840x2160],http://0/udp/239.77.1.237:5146
-CCTV1 综合[1920x1080],http://0/udp/239.77.0.119:5146
-CCTV1 综合[1920x1080],http://0/udp/239.77.0.129:5146
-CCTV1 综合[1920x1080],http://0/udp/239.77.0.86:5146
-CCTV1 综合[1920x1080],http://0/udp/239.77.1.144:5146
-CCTV1 综合[1920x1080],http://0/udp/239.77.1.17:5146
-CCTV2 财经[1920x1080],http://0/udp/239.253.43.17:5146
-CCTV2 财经[1920x1080],http://0/udp/239.77.0.137:5146
-CCTV2 财经[1920x1080],http://0/udp/239.77.1.158:5146
-CCTV3 综艺[1920x1080],http://0/udp/239.77.0.169:5146
-CCTV3 综艺[1920x1080],http://0/udp/239.77.0.175:5146
-CCTV4 中文国际[1920x1080],http://0/udp/239.77.0.78:5146
-CCTV4 中文国际[1920x1080],http://0/udp/239.77.1.163:5146
-CCTV4 中文国际[1920x1080],http://0/udp/239.77.1.166:5146
-CCTV4 中文国际欧洲[1920x1080],http://0/udp/239.253.43.120:5146
-CCTV5 体育[1920x1080],http://0/udp/239.77.0.170:5146
-CCTV5 体育[1920x1080],http://0/udp/239.77.0.177:5146
-CCTV5 中文国际美洲[1920x1080],http://0/udp/239.253.43.121:5146
-CCTV5+ 体育赛事[1920x1080],http://0/udp/239.77.0.87:5146
-CCTV5+ 体育赛事[1920x1080],http://0/udp/239.77.1.31:5146
-CCTV6 电影[1920x1080],http://0/udp/239.77.0.171:5146
-CCTV6 电影[1920x1080],http://0/udp/239.77.0.178:5146
-CCTV7 国防军事[1920x1080],http://0/udp/239.77.0.138:5146
-CCTV7 国防军事[1920x1080],http://0/udp/239.77.1.159:5146
-CCTV7 国防军事[1920x1080],http://0/udp/239.77.1.167:5146
-CCTV8 电视剧[1920x1080],http://0/udp/239.77.0.172:5146
-CCTV8 电视剧[1920x1080],http://0/udp/239.77.0.181:5146
-CCTV9 纪录[1920x1080],http://0/udp/239.77.0.135:5146
-CCTV9 纪录[1920x1080],http://0/udp/239.77.1.160:5146
-CCTV9 纪录[1920x1080],http://0/udp/239.77.1.168:5146
-CCTV10 科教[1920x1080],http://0/udp/239.77.0.134:5146
-CCTV10 科教[1920x1080],http://0/udp/239.77.1.113:5146
-CCTV10 科教[1920x1080],http://0/udp/239.77.1.169:5146
-CCTV11 戏曲[1920x1080],http://0/udp/239.77.1.238:5146
-CCTV12 社会与法[1920x1080],http://0/udp/239.77.0.136:5146
-CCTV12 社会与法[1920x1080],http://0/udp/239.77.1.109:5146
-CCTV12 社会与法[1920x1080],http://0/udp/239.77.1.170:5146
-CCTV13 新闻[1920x1080],http://0/udp/239.253.43.196:5146
-CCTV13 新闻[1920x1080],http://0/udp/239.77.0.188:5146
-CCTV14 少儿[1920x1080],http://0/udp/239.77.0.133:5146
-CCTV14 少儿[1920x1080],http://0/udp/239.77.1.161:5146
-CCTV14 少儿[1920x1080],http://0/udp/239.77.1.171:5146
-CCTV15 音乐[1920x1080],http://0/udp/239.77.1.239:5146
-CCTV16 奥林匹克[1920x1080],http://0/udp/239.77.0.165:5146
-CCTV16 奥林匹克[1920x1080],http://0/udp/239.77.1.76:5146
-CCTV17 农业农村[1920x1080],http://0/udp/239.77.0.198:5146
-CCTV17 农业农村[1920x1080],http://0/udp/239.77.1.121:5146
-CCTV兵器科技[1920x1080],http://0/udp/239.253.43.18:5146
-CCTV兵器科技[1920x1080],http://0/udp/239.253.43.9:5146
-CCTV第一剧场[1920x1080],http://0/udp/239.253.43.15:5146
-CCTV第一剧场[1920x1080],http://0/udp/239.253.43.28:5146
-CCTV电视指南[1920x1080],http://0/udp/239.253.43.10:5146
-CCTV电视指南[1920x1080],http://0/udp/239.253.43.19:5146
-CCTV风云剧场[1920x1080],http://0/udp/239.253.43.16:5146
-CCTV风云剧场[1920x1080],http://0/udp/239.253.43.26:5146
-CCTV风云音乐[1920x1080],http://0/udp/239.253.43.29:5146
-CCTV风云音乐[1920x1080],http://0/udp/239.253.43.6:5146
-CCTV风云足球[1920x1080],http://0/udp/239.253.43.14:5146
-CCTV风云足球[1920x1080],http://0/udp/239.253.43.20:5146
-CCTV高尔夫·网球[1920x1080],http://0/udp/239.253.43.12:5146
-CCTV高尔夫·网球[1920x1080],http://0/udp/239.253.43.22:5146
-CCTV怀旧剧场[1920x1080],http://0/udp/239.253.43.25:5146
-CCTV怀旧剧场[1920x1080],http://0/udp/239.253.43.5:5146
-CCTV女性时尚[1920x1080],http://0/udp/239.253.43.23:5146
-CCTV女性时尚[1920x1080],http://0/udp/239.253.43.8:5146
-CCTV世界地理[1920x1080],http://0/udp/239.253.43.24:5146
-CCTV世界地理[1920x1080],http://0/udp/239.253.43.7:5146
-CCTV央视台球[1920x1080],http://0/udp/239.253.43.11:5146
-CCTV央视台球[1920x1080],http://0/udp/239.253.43.21:5146
-CCTV央视文化精品[1920x1080],http://0/udp/239.253.43.13:5146
-CCTV央视文化精品[1920x1080],http://0/udp/239.253.43.27:5146
-CETV1[1920x1080],http://0/udp/239.77.0.200:5146
-CETV1[1920x1080],http://0/udp/239.77.1.222:5146
-CETV4[1920x1080],http://0/udp/239.253.43.114:5146
-CETV4[1920x1080],http://0/udp/239.253.43.40:5146
-CETV4[1920x1080],http://0/udp/239.77.1.200:5146
-CETV早期教育[1920x1080],http://0/udp/239.77.0.180:5146
-CGTN[1920x1080],http://0/udp/239.77.0.199:5146
-CGTN阿拉伯语[1920x1080],http://0/udp/239.253.43.200:5146
-CGTN俄罗斯语[1920x1080],http://0/udp/239.253.43.201:5146
-CGTN法语[1920x1080],http://0/udp/239.77.0.228:5146
-CGTN纪录[1920x1080],http://0/udp/239.253.43.122:5146
-CGTN西班牙语[1920x1080],http://0/udp/239.77.0.221:5146
-广东大湾区卫视[1920x1080],http://0/udp/239.77.0.215:5146
-湖南卫视[1920x1080],http://0/udp/239.77.0.127:5146
-湖南卫视[1920x1080],http://0/udp/239.77.0.88:5146
-湖南卫视[1920x1080],http://0/udp/239.77.1.129:5146
-湖南卫视[1920x1080],http://0/udp/239.77.1.5:5146
-吉林卫视[1920x1080],http://0/udp/239.77.0.150:5146
-吉林卫视[1920x1080],http://0/udp/239.77.1.111:5146
-江苏卫视[1920x1080],http://0/udp/239.77.0.126:5146
-江苏卫视[1920x1080],http://0/udp/239.77.0.90:5146
-江苏卫视[1920x1080],http://0/udp/239.77.1.149:5146
-江苏卫视[1920x1080],http://0/udp/239.77.1.18:5146
-广东卫视,http://0/udp/239.77.1.19:5146
-广东卫视,http://0/udp/239.77.1.152:5146
-广东卫视,http://0/udp/239.77.0.84:5146
-大湾区卫视,http://0/udp/239.77.0.215:5146
-深圳卫视,http://0/udp/239.77.1.3:5146
-深圳卫视,http://0/udp/239.77.1.148:5146
-深圳卫视,http://0/udp/239.77.0.92:5146
-湖南卫视,http://0/udp/239.77.1.5:5146
-湖南卫视,http://0/udp/239.77.0.88:5146
-浙江卫视,http://0/udp/239.77.1.33:5146
-浙江卫视,http://0/udp/239.77.0.89:5146
-江苏卫视,http://0/udp/239.77.1.18:5146
-江苏卫视,http://0/udp/239.77.0.90:5146
-东方卫视,http://0/udp/239.77.1.218:5146
-东方卫视,http://0/udp/239.77.0.98:5146
-安徽卫视,http://0/udp/239.77.1.92:5146
-安徽卫视,http://0/udp/239.77.0.183:5146
-北京卫视,http://0/udp/239.77.1.4:5146
-北京卫视,http://0/udp/239.77.1.151:5146
-北京卫视,http://0/udp/239.77.0.91:5146
-天津卫视,http://0/udp/239.77.1.141:5146
-天津卫视,http://0/udp/239.77.1.182:5146
-天津卫视,http://0/udp/239.77.0.97:5146
-山东卫视,http://0/udp/239.77.1.142:5146
-山东卫视,http://0/udp/239.77.0.94:5146
-江西卫视,http://0/udp/239.77.1.219:5146
-江西卫视,http://0/udp/239.77.0.149:5146
-湖北卫视,http://0/udp/239.77.1.93:5146
-湖北卫视,http://0/udp/239.77.1.174:5146
-湖北卫视,http://0/udp/239.77.0.95:5146
-辽宁卫视,http://0/udp/239.77.1.103:5146
-辽宁卫视,http://0/udp/239.77.0.123:5146
-黑龙江卫视,http://0/udp/239.77.1.6:5146
-黑龙江卫视,http://0/udp/239.77.1.179:5146
-黑龙江卫视,http://0/udp/239.77.0.93:5146
-贵州卫视,http://0/udp/239.77.1.221:5146
-贵州卫视,http://0/udp/239.77.0.230:5146
-四川卫视,http://0/udp/239.77.1.215:5146
-四川卫视,http://0/udp/239.77.0.159:5146
-河南卫视,http://0/udp/239.77.1.229:5146
-河南卫视,http://0/udp/239.77.0.17:5146
-云南卫视,http://0/udp/239.253.43.37:5146
-云南卫视,http://0/udp/239.253.43.100:5146
-重庆卫视,http://0/udp/239.77.1.162:5146
-重庆卫视,http://0/udp/239.77.0.182:5146
-河北卫视,http://0/udp/239.77.1.214:5146
-河北卫视,http://0/udp/239.77.0.148:5146
-东南卫视,http://0/udp/239.77.1.104:5146
-东南卫视,http://0/udp/239.77.0.146:5146
-广西卫视,http://0/udp/239.253.43.36:5146
-广西卫视,http://0/udp/239.77.0.139:5146
-吉林卫视,http://0/udp/239.77.1.111:5146
-吉林卫视,http://0/udp/239.77.0.150:5146
-青海卫视,http://0/udp/239.253.43.125:5146
-海南卫视,http://0/udp/239.253.43.35:5146
-海南卫视,http://0/udp/239.253.43.101:5146
-甘肃卫视,http://0/udp/239.77.0.189:5146
-三沙卫视,http://0/udp/239.253.43.113:5146
-广东综艺(4k),http://0/udp/239.77.0.244:5146
-广东综艺(4k),http://0/udp/239.77.0.245:5146
-广东珠江,http://0/udp/239.77.0.1:5146
-广东新闻,http://0/udp/239.77.0.173:5146
-广东民生,http://0/udp/239.77.0.225:5146
-广东体育,http://0/udp/239.77.0.112:5146
-经济科教,http://0/udp/239.77.0.85:5146
-广东影视,http://0/udp/239.77.0.217:5146
-广东少儿,http://0/udp/239.77.0.250:5146
-嘉佳卡通,http://0/udp/239.77.0.179:5146
-岭南戏曲,http://0/udp/239.77.0.122:5146
-现代教育,http://0/udp/239.77.0.213:5146
-广州综合,http://0/udp/239.253.43.71:5146
-广州新闻,http://0/udp/239.253.43.72:5146
-广州影视,http://0/udp/239.253.43.73:5146
-广州法治,http://0/udp/239.253.43.74:5146
-深圳都市频道,http://0/udp/239.77.1.176:5146
-深圳都市频道,http://0/udp/239.77.1.124:5146
-深圳电视剧频道,http://0/udp/239.77.1.177:5146
-深圳电视剧频道,http://0/udp/239.77.1.125:5146
-深圳财经生活,http://0/udp/239.77.1.242:5146
-深圳娱乐频道,http://0/udp/239.77.1.243:5146
-深圳体育健康,http://0/udp/239.77.1.128:5146
-深圳体育健康,http://0/udp/239.77.1.140:5146
-深圳少儿频道,http://0/udp/239.77.1.244:5146
-深圳公共频道,http://0/udp/239.77.1.178:5146
-深圳公共频道,http://0/udp/239.77.1.126:5146
-深圳宝安频道,http://0/udp/239.77.1.67:5146
-深圳龙岗频道,http://0/udp/239.77.1.223:5146
-深圳众创TV,http://0/udp/239.77.1.247:5146
-深圳宜和购物,http://0/udp/239.77.1.87:5146
-韶关新闻综合,http://0/udp/239.77.0.117:5146
-湛江新闻综合,http://0/udp/239.77.0.141:5146
-湛江公共,http://0/udp/239.77.0.140:5146
-揭阳综合,http://0/udp/239.77.0.229:5146
-揭阳生活,http://0/udp/239.77.0.251:5146
-汕尾新闻综合,http://0/udp/239.77.0.25:5146
-汕尾文化生活,http://0/udp/239.77.0.187:5146
-江门综合,http://0/udp/239.77.0.201:5146
-江门侨乡生活,http://0/udp/239.77.0.202:5146
-珠海-1,http://0/udp/239.77.0.155:5146
-珠海-2,http://0/udp/239.77.0.154:5146
-肇庆综合,http://0/udp/239.253.43.1:5146
-肇庆生活服务,http://0/udp/239.253.43.2:5146
-河源综合,http://0/udp/239.253.43.213:5146
-河源公共,http://0/udp/239.253.43.214:5146
-清远新闻综合,http://0/udp/239.253.43.33:5146
-清远文旅生活,http://0/udp/239.253.43.34:5146
-云浮综合,http://0/udp/239.77.0.253:5146
-云浮文旅,http://0/udp/239.77.0.254:5146
-茂名综合,http://0/udp/239.77.0.206:5146
-茂名文化生活,http://0/udp/239.77.0.207:5146
-汕头综合,http://0/udp/239.77.1.130:5146
-汕头综合,http://0/udp/239.253.43.45:5146
-汕头经济生活,http://0/udp/239.77.1.131:5146
-汕头经济生活,http://0/udp/239.253.43.46:5146
-汕头文旅体育,http://0/udp/239.77.1.132:5146
-汕头文旅体育,http://0/udp/239.253.43.47:5146
-佛山公共,http://0/udp/239.253.43.53:5146
-佛山南海,http://0/udp/239.253.43.54:5146
-佛山顺德,http://0/udp/239.253.43.55:5146
-佛山影视,http://0/udp/239.253.43.56:5146
-佛山综合,http://0/udp/239.253.43.57:5146
-东莞新闻综合,http://0/udp/239.253.43.104:5146
-东莞生活资讯,http://0/udp/239.253.43.105:5146
-中山综合,http://0/udp/239.253.43.62:5146
-香山文化,http://0/udp/239.253.43.63:5146
-潮州综合,http://0/udp/239.253.43.70:5146
-潮州民生,http://0/udp/239.253.43.75:5146
-徐闻综合,http://0/udp/239.253.43.112:5146
-梅州1套,http://0/udp/239.253.43.123:5146
-客家生活,http://0/udp/239.253.43.124:5146
-广东综艺(4k),http://urlurlurl/udp/239.77.0.244:5146
-广东综艺(4k),http://urlurlurl/udp/239.77.0.245:5146
-CCTV-1,http://0/udp/239.77.1.17:5146
-CCTV-1,http://0/udp/239.77.1.144:5146
-CCTV-1,http://0/udp/239.77.0.119:5146
-CCTV-2,http://0/udp/239.77.1.158:5146
-CCTV-3,http://0/udp/239.77.0.169:5146
-CCTV-4,http://0/udp/239.77.1.163:5146
-CCTV-4,http://0/udp/239.77.1.166:5146
-CCTV-4,http://0/udp/239.77.0.78:5146
-CCTV-4美洲,http://0/udp/239.253.43.121:5146
-CCTV-4欧洲,http://0/udp/239.253.43.120:5146
-CCTV-5,http://0/udp/239.77.0.170:5146
-CCTV-5+,http://0/udp/239.77.0.87:5146
-CCTV-5+,http://0/udp/239.77.1.31:5146
-CCTV-6,http://0/udp/239.77.0.171:5146
-CCTV-7,http://0/udp/239.77.1.159:5146
-CCTV-7,http://0/udp/239.77.1.167:5146
-CCTV-8,http://0/udp/239.77.0.172:5146
-CCTV-9,http://0/udp/239.77.1.160:5146
-CCTV-9,http://0/udp/239.77.1.168:5146
-CCTV-10,http://0/udp/239.77.1.113:5146
-CCTV-10,http://0/udp/239.77.1.169:5146
-CCTV-11,http://0/udp/239.77.1.238:5146
-CCTV-12,http://0/udp/239.77.1.109:5146
-CCTV-13,http://0/udp/239.77.0.188:5146
-CCTV-13,http://0/udp/239.253.43.196:5146
-CCTV-14,http://0/udp/239.77.1.161:5146
-CCTV-15,http://0/udp/239.77.1.239:5146
-CCTV-16,http://0/udp/239.77.0.165:5146
-CCTV-16,http://0/udp/239.77.1.76:5146
-CCTV-17,http://0/udp/239.77.1.121:5146
-CCTV-17,http://0/udp/239.77.0.198:5146
-CGTN英语,http://0/udp/239.77.0.199:5146
-CGTN Documentary,http://0/udp/239.253.43.122:5146
-CGTN西班牙语,http://0/udp/239.77.0.221:5146
-CGTN法语,http://0/udp/239.77.0.228:5146
-CGTN阿拉伯语,http://0/udp/239.253.43.200:5146
-CGTN俄语,http://0/udp/239.253.43.201:5146
-兵器科技,http://0/udp/239.253.43.18:5146
-兵器科技,http://0/udp/239.253.43.9:5146
-电视指南,http://0/udp/239.253.43.19:5146
-电视指南,http://0/udp/239.253.43.10:5146
-风云足球,http://0/udp/239.253.43.20:5146
-风云足球,http://0/udp/239.253.43.14:5146
-央视台球,http://0/udp/239.253.43.21:5146
-央视台球,http://0/udp/239.253.43.11:5146
-高尔夫网球,http://0/udp/239.253.43.22:5146
-高尔夫网球,http://0/udp/239.253.43.12:5146
-女性时尚,http://0/udp/239.253.43.23:5146
-女性时尚,http://0/udp/239.253.43.8:5146
-世界地理,http://0/udp/239.253.43.24:5146
-世界地理,http://0/udp/239.253.43.7:5146
-怀旧剧场,http://0/udp/239.253.43.25:5146
-怀旧剧场,http://0/udp/239.253.43.5:5146
-风云剧场,http://0/udp/239.253.43.26:5146
-风云剧场,http://0/udp/239.253.43.16:5146
-央视文化精品,http://0/udp/239.253.43.27:5146
-央视文化精品,http://0/udp/239.253.43.13:5146
-第一剧场,http://0/udp/239.253.43.28:5146
-第一剧场,http://0/udp/239.253.43.15:5146
-风云音乐,http://0/udp/239.253.43.29:5146
-风云音乐,http://0/udp/239.253.43.6:5146
+港澳,#genre#
+HOY TV,sop://br4.gmtv.net:80/20338
+HOY資訊臺,sop://br4.gmtv.net:80/40008
+NOW LIVE,sop://br4.gmtv.net:80/40001
+NOW NEWS,sop://br4.gmtv.net:80/43002
+RTHK TV 31,sop://br4.gmtv.net:80/40003
+RTHK TV 32,sop://br4.gmtv.net:80/40004
+TVB J1,sop://br4.gmtv.net:80/40032
+TVB PLUS,sop://br4.gmtv.net:80/20098
+TVBS 新聞,sop://br4.gmtv.net:80/23103
+TVB娛樂新聞臺,sop://br4.gmtv.net:80/20104
+TVB明珠臺,sop://br4.gmtv.net:80/23111
+TVB星河頻道,sop://br4.gmtv.net:80/23114
+TVB無線新聞臺,sop://br4.gmtv.net:80/23110
+TVB經典,sop://br4.gmtv.net:80/23096
+VIU TV 6,sop://br4.gmtv.net:80/40025
+VIUTV,sop://br4.gmtv.net:80/23105
+新時代 1,sop://br4.gmtv.net:80/43026
+新時代 2,sop://br4.gmtv.net:80/40021
+新時代西部,sop://br4.gmtv.net:80/40022
+有線18臺,sop://br4.gmtv.net:80/20100
+澳門蓮花,sop://br4.gmtv.net:80/40023
+澳門衛視,sop://br4.gmtv.net:80/40017
+罪案偵緝,sop://br4.gmtv.net:80/20250
+翡翠臺,sop://br4.gmtv.net:80/23106
+耀才財經,sop://br4.gmtv.net:80/40016
+陽光衛視,sop://br4.gmtv.net:80/40028
+香港國際財經臺,sop://br4.gmtv.net:80/40013
+香港衛視HKS,sop://br4.gmtv.net:80/40010
+鳳凰中文臺,sop://br4.gmtv.net:80/20108
+鳳凰衛視臺,sop://br4.gmtv.net:80/20107
+鳳凰資訊臺,sop://br4.gmtv.net:80/20109
+鳳凰香港,sop://br4.gmtv.net:80/20107
+黃金翡翠臺,sop://br4.gmtv.net:80/40009
+臺灣,#genre#
+AXN臺灣,sop://br4.gmtv.net:80/23244
+CI罪案偵緝,sop://br4.gmtv.net:80/20250
+CLASSICA 古典樂,sop://br4.gmtv.net:80/20156
+CN卡通,sop://br4.gmtv.net:80/20264
+DAZN 1,sop://br4.gmtv.net:80/20331
+DAZN 2,sop://br4.gmtv.net:80/20077
+ELTA  1,sop://br4.gmtv.net:80/23253
+ELTA 2,sop://br4.gmtv.net:80/23317
+ELTA 3,sop://br4.gmtv.net:80/23219
+ELTA 4,sop://br4.gmtv.net:80/20373
+ELTA MAX1,sop://br4.gmtv.net:80/20258
+ELTA MAX2,sop://br4.gmtv.net:80/20259
+ELTA MAX3,sop://br4.gmtv.net:80/20260
+ELTA MAX4,sop://br4.gmtv.net:80/20272
+ELTA MAX5,sop://br4.gmtv.net:80/20706
+ELTA MAX6,sop://br4.gmtv.net:80/20707
+ELTA MAX7,sop://br4.gmtv.net:80/20708
+ELTA MAX8,sop://br4.gmtv.net:80/20709
+ELTA影劇臺,sop://br4.gmtv.net:80/20318
+ELTA綜合,sop://br4.gmtv.net:80/20255
+ELTV英語學習臺,sop://br4.gmtv.net:80/20802
+EYE TV旅遊,sop://br4.gmtv.net:80/20256
+I-FUN 動漫臺,sop://br4.gmtv.net:80/20794
+JET綜合,sop://br4.gmtv.net:80/20263
+LIVEABC互動英語頻道,sop://br4.gmtv.net:80/20236
+MOMO綜合臺,sop://br4.gmtv.net:80/20770
+MTV LIVE 臺灣,sop://br4.gmtv.net:80/20267
+TVBS精采,sop://br4.gmtv.net:80/20305
+VIVA 1臺,sop://br4.gmtv.net:80/20055
+ViVa 2臺,sop://br4.gmtv.net:80/20285
+Z頻道,sop://br4.gmtv.net:80/20297
+三立INEWS,sop://br4.gmtv.net:80/20341
+三立戲劇臺,sop://br4.gmtv.net:80/20313
+三立新聞臺,sop://br4.gmtv.net:80/23342
+三立綜合臺,sop://br4.gmtv.net:80/20343
+三立臺灣臺,sop://br4.gmtv.net:80/23340
+三立都會臺,sop://br4.gmtv.net:80/23339
+中天亞洲臺,sop://br4.gmtv.net:80/20370
+中天娛樂臺,sop://br4.gmtv.net:80/20371
+中天綜合臺,sop://br4.gmtv.net:80/20372
+中視CTV,sop://br4.gmtv.net:80/23367
+中視新聞HD,sop://br4.gmtv.net:80/20368
+中視經典臺,sop://br4.gmtv.net:80/20366
+中視菁采臺,sop://br4.gmtv.net:80/20089
+亞洲美食,sop://br4.gmtv.net:80/20361
+人間衛視,sop://br4.gmtv.net:80/20325
+佛衛慈悲臺,sop://br4.gmtv.net:80/20789
+信吉衛視,sop://br4.gmtv.net:80/20333
+信大電視,sop://br4.gmtv.net:80/20142
+八大娛樂,sop://br4.gmtv.net:80/20051
+八大戲劇HD,sop://br4.gmtv.net:80/23274
+八大第1臺HD,sop://br4.gmtv.net:80/20273
+八大精彩,sop://br4.gmtv.net:80/20232
+八大綜合HD,sop://br4.gmtv.net:80/20276
+八大綜藝,sop://br4.gmtv.net:80/20268
+公視2HD,sop://br4.gmtv.net:80/20271
+公視3HD,sop://br4.gmtv.net:80/20298
+公視戲劇,sop://br4.gmtv.net:80/20798
+動物星球,sop://br4.gmtv.net:80/20093
+博斯無限2,sop://br4.gmtv.net:80/20319
+博斯網球,sop://br4.gmtv.net:80/20279
+博斯運動I,sop://br4.gmtv.net:80/20282
+博斯魅力,sop://br4.gmtv.net:80/20091
+原住民族電視,sop://br4.gmtv.net:80/20245
+國興衛視,sop://br4.gmtv.net:80/20147
+壹電視新聞,sop://br4.gmtv.net:80/20363
+大愛一臺,sop://br4.gmtv.net:80/20284
+大愛二臺HD,sop://br4.gmtv.net:80/20086
+大立電視臺,sop://br4.gmtv.net:80/20790
+富立電視臺,sop://br4.gmtv.net:80/20791
+寰宇新聞台灣,sop://br4.gmtv.net:80/20309
+寰宇新聞臺,sop://br4.gmtv.net:80/20310
+寰宇財經臺,sop://br4.gmtv.net:80/20241
+年代MUCH,sop://br4.gmtv.net:80/20312
+年代新聞臺,sop://br4.gmtv.net:80/23337
+幸福空間居家,sop://br4.gmtv.net:80/20238
+影迷數位電影臺,sop://br4.gmtv.net:80/20797
+智林體育臺,sop://br4.gmtv.net:80/20045
+東森戲劇,sop://br4.gmtv.net:80/20288
+東森洋片,sop://br4.gmtv.net:80/23290
+東森綜合,sop://br4.gmtv.net:80/23221
+東森財經新聞,sop://br4.gmtv.net:80/23286
+東森超視,sop://br4.gmtv.net:80/20316
+東森電影,sop://br4.gmtv.net:80/20296
+東風衛視,sop://br4.gmtv.net:80/20767
+民視HD,sop://br4.gmtv.net:80/23334
+民視影劇,sop://br4.gmtv.net:80/20315
+民視新聞臺,sop://br4.gmtv.net:80/23336
+民視旅遊臺,sop://br4.gmtv.net:80/20793
+民視無線臺,sop://br4.gmtv.net:80/20800
+民視第一臺,sop://br4.gmtv.net:80/20365
+民視綜藝,sop://br4.gmtv.net:80/20144
+民視臺灣臺,sop://br4.gmtv.net:80/20335
+海豚綜合台,sop://br4.gmtv.net:80/20330
+生命電視臺,sop://br4.gmtv.net:80/20327
+緯來戲劇臺,sop://br4.gmtv.net:80/20254
+緯來綜合臺,sop://br4.gmtv.net:80/20352
+緯來育樂台,sop://br4.gmtv.net:80/20351
+緯來電影臺,sop://br4.gmtv.net:80/23223
+緯來體育台,sop://br4.gmtv.net:80/20349
+美食星球,sop://br4.gmtv.net:80/20332
+臺灣戲劇臺,sop://br4.gmtv.net:80/20795
+臺視 HD,sop://br4.gmtv.net:80/23344
+臺視新聞臺,sop://br4.gmtv.net:80/20345
+臺視財經,sop://br4.gmtv.net:80/20222
+華藏衛視,sop://br4.gmtv.net:80/20329
+華視新聞資訊,sop://br4.gmtv.net:80/20307
+親子臺,sop://br4.gmtv.net:80/21101
+達文西頻道,sop://br4.gmtv.net:80/20094
+采昌影劇,sop://br4.gmtv.net:80/20095
+金光布袋戲,sop://br4.gmtv.net:80/20237
+電影原聲臺CMUSIC,sop://br4.gmtv.net:80/20239
+霹靂臺灣,sop://br4.gmtv.net:80/20248
+靖天卡通,sop://br4.gmtv.net:80/20231
+靖天國際,sop://br4.gmtv.net:80/20225
+靖天戲劇,sop://br4.gmtv.net:80/20388
+靖天日本,sop://br4.gmtv.net:80/20227
+靖天映畫,sop://br4.gmtv.net:80/20302
+靖天歡樂,sop://br4.gmtv.net:80/20228
+靖天綜合,sop://br4.gmtv.net:80/20230
+靖天育樂,sop://br4.gmtv.net:80/20226
+靖天資訊,sop://br4.gmtv.net:80/20229
+靖天電影臺,sop://br4.gmtv.net:80/20252
+靖洋卡通,sop://br4.gmtv.net:80/20389
+靖洋戲劇,sop://br4.gmtv.net:80/20261
+非凡商業,sop://br4.gmtv.net:80/20220
+非凡新聞HD,sop://br4.gmtv.net:80/23295
+高點綜臺,sop://br4.gmtv.net:80/20355
+龍祥時代,sop://br4.gmtv.net:80/24100
+龍華偶像,sop://br4.gmtv.net:80/20088
+龍華戲劇,sop://br4.gmtv.net:80/20247
+龍華日韓,sop://br4.gmtv.net:80/20145
+龍華經典,sop://br4.gmtv.net:80/20287
+龍華電影,sop://br4.gmtv.net:80/20092
+日本,#genre#
+ABCテレビ,sop://br4.gmtv.net:80/20164
+BS-TBS,sop://br4.gmtv.net:80/20165
+BS10スターチャンネル,sop://br4.gmtv.net:80/20899
+BSテレ東,sop://br4.gmtv.net:80/20183
+BSフジ,sop://br4.gmtv.net:80/20168
+BS日テレ,sop://br4.gmtv.net:80/20170
+BS朝日,sop://br4.gmtv.net:80/20169
+JAPANEWS 24,sop://br4.gmtv.net:80/20181
+JPNスポーツ 1,sop://br4.gmtv.net:80/20171
+JPNスポーツ 2,sop://br4.gmtv.net:80/20172
+JPNスポーツ 3,sop://br4.gmtv.net:80/20173
+JPNスポーツ 4,sop://br4.gmtv.net:80/20174
+MBS チャンネル,sop://br4.gmtv.net:80/20175
+NHK Eテレ,sop://br4.gmtv.net:80/20192
+NHK WORLD JAPAN,sop://br4.gmtv.net:80/50120
+NHK 総合大阪,sop://br4.gmtv.net:80/20179
+WOWOW プライム,sop://br4.gmtv.net:80/20184
+WOWOW ライブ,sop://br4.gmtv.net:80/20185
+キッズステーション,sop://br4.gmtv.net:80/20898
+グリーン チャンネル,sop://br4.gmtv.net:80/20186
+ゴルフネットワーク,sop://br4.gmtv.net:80/20187
+サンテレビ,sop://br4.gmtv.net:80/20188
+スカイA,sop://br4.gmtv.net:80/20189
+チャンネル銀河,sop://br4.gmtv.net:80/20903
+テレビ大阪,sop://br4.gmtv.net:80/20166
+テレビ朝日,sop://br4.gmtv.net:80/20191
+テレビ東京,sop://br4.gmtv.net:80/20193
+フジテレビ,sop://br4.gmtv.net:80/20194
+ムービープラス,sop://br4.gmtv.net:80/20167
+日テレ,sop://br4.gmtv.net:80/20200
+日テレ NEWS24,sop://br4.gmtv.net:80/20196
+日テレ ジータス,sop://br4.gmtv.net:80/20201
+映画・チャンネルNECO,sop://br4.gmtv.net:80/20190
+時代劇専門,sop://br4.gmtv.net:80/20203
+東京MX 1,sop://br4.gmtv.net:80/20182
+東映チャンネル,sop://br4.gmtv.net:80/20906
+衛星劇場,sop://br4.gmtv.net:80/20907
+ＮＨＫ ＢＳ4K,sop://br4.gmtv.net:80/20177
+韓國,#genre#
+CBS,sop://br4.gmtv.net:80/20217
+JTBC,sop://br4.gmtv.net:80/20204
+JTBC GOLF,sop://br4.gmtv.net:80/20208
+JTBC골프,sop://br4.gmtv.net:80/20208
+KBS 1,sop://br4.gmtv.net:80/20213
+KBS 2,sop://br4.gmtv.net:80/20214
+KBS KOREA,sop://br4.gmtv.net:80/20211
+KMTV,sop://br4.gmtv.net:80/20212
+MBC,sop://br4.gmtv.net:80/20210
+MBN,sop://br4.gmtv.net:80/20867
+NBS골프,sop://br4.gmtv.net:80/20207
+SBS,sop://br4.gmtv.net:80/20215
+SBS GOLF,sop://br4.gmtv.net:80/20216
+SBS PLUS,sop://br4.gmtv.net:80/20206
+SBS골프,sop://br4.gmtv.net:80/20216
+SBS플러스,sop://br4.gmtv.net:80/20206
+SPOTV,sop://br4.gmtv.net:80/50127
+SPOTV2,sop://br4.gmtv.net:80/21079
+TVN,sop://br4.gmtv.net:80/20205
+TVN MOVIES,sop://br4.gmtv.net:80/21083
+TV조선,sop://br4.gmtv.net:80/20863
+YTN,sop://br4.gmtv.net:80/20218
+연합뉴스TV,sop://br4.gmtv.net:80/20866
+오락 KMTV,sop://br4.gmtv.net:80/20306
+채널A,sop://br4.gmtv.net:80/20862
+한국경제 TV,sop://br4.gmtv.net:80/20865
+馬來國際,#genre#
+AEC,sop://br4.gmtv.net:80/23418
+AL JAZEERA,sop://br4.gmtv.net:80/20466
+ANIMAX,sop://br4.gmtv.net:80/20251
+AOD 311,sop://br4.gmtv.net:80/23419
+AURA,sop://br4.gmtv.net:80/21034
+AXN,sop://br4.gmtv.net:80/24013
+BADMINTON,sop://br4.gmtv.net:80/20561
+CERIA,sop://br4.gmtv.net:80/20494
+CHANNEL 5,sop://br4.gmtv.net:80/20149
+CHANNEL 8,sop://br4.gmtv.net:80/23150
+CNA,sop://br4.gmtv.net:80/21073
+CNN,sop://br4.gmtv.net:80/21023
+COLORS TAMIL,sop://br4.gmtv.net:80/21074
+CTI ASIA,sop://br4.gmtv.net:80/21025
+FOOD NTWK,sop://br4.gmtv.net:80/21037
+HITS,sop://br4.gmtv.net:80/21041
+KIX,sop://br4.gmtv.net:80/50015
+PHOENIX NEWS,sop://br4.gmtv.net:80/21032
+SUN TV,sop://br4.gmtv.net:80/21056
+TLC,sop://br4.gmtv.net:80/21057
+TVB XING HE,sop://br4.gmtv.net:80/21006
+全佳QUAN JIA,sop://br4.gmtv.net:80/20408
+天映經典CCM,sop://br4.gmtv.net:80/20396
+天映頻道,sop://br4.gmtv.net:80/20242
+愛奇藝iQIYI,sop://br4.gmtv.net:80/20469
+歡喜臺 HUA HEE DAI,sop://br4.gmtv.net:80/23411
+華麗臺 WAH LAI TOI,sop://br4.gmtv.net:80/20496
+美國,#genre#
+ABC,sop://br4.gmtv.net:80/10049
+ABC NEWS,sop://br4.gmtv.net:80/20243
+ADULT SWIM,sop://br4.gmtv.net:80/10086
+AMC,sop://br4.gmtv.net:80/10084
+BBC EARTH 1,sop://br4.gmtv.net:80/21005
+BBC LIFESTYLE,sop://br4.gmtv.net:80/21009
+BBC WORLD NEWS,sop://br4.gmtv.net:80/21072
+BEIN  SPORTS 5,sop://br4.gmtv.net:80/10034
+BEIN SPORT 3,sop://br4.gmtv.net:80/21014
+BEIN SPORTS,sop://br4.gmtv.net:80/21015
+BEIN SPORTS 6,sop://br4.gmtv.net:80/10035
+BEIN SPORTS 7,sop://br4.gmtv.net:80/10036
+BEIN SPORTS 8,sop://br4.gmtv.net:80/10037
+BEIN SPORTS 9,sop://br4.gmtv.net:80/10038
+BEIN SPORTS 10,sop://br4.gmtv.net:80/10039
+BEIN SPORTS 12,sop://br4.gmtv.net:80/10041
+BET SOUL,sop://br4.gmtv.net:80/10085
+BNN BLOOMBERG,sop://br4.gmtv.net:80/20736
+CARTOON NETWORK ENG,sop://br4.gmtv.net:80/21092
+CBC NEWS NETWORK,sop://br4.gmtv.net:80/20741
+CBS HD-US,sop://br4.gmtv.net:80/10032
+CBS SPORTS NETWORK,sop://br4.gmtv.net:80/10031
+CHCH,sop://br4.gmtv.net:80/20704
+CINEMAX-US,sop://br4.gmtv.net:80/10047
+CMT,sop://br4.gmtv.net:80/10087
+CNBC EN,sop://br4.gmtv.net:80/21022
+CNN HD,sop://br4.gmtv.net:80/21023
+COMEDY CENTRAL,sop://br4.gmtv.net:80/10088
+CRAVE 1,sop://br4.gmtv.net:80/20716
+CTV,sop://br4.gmtv.net:80/20703
+CTV 2,sop://br4.gmtv.net:80/20705
+CTV COMEDY,sop://br4.gmtv.net:80/20714
+CTV NEWS,sop://br4.gmtv.net:80/20740
+CTV SCI-FI,sop://br4.gmtv.net:80/20715
+CW,sop://br4.gmtv.net:80/10098
+DISCOVERY 1,sop://br4.gmtv.net:80/20752
+DISCOVERY ASIA,sop://br4.gmtv.net:80/20056
+DISCOVERY SCIENCE,sop://br4.gmtv.net:80/20785
+DW NEWS,sop://br4.gmtv.net:80/20061
+EARTH TV,sop://br4.gmtv.net:80/20364
+EPIX 2,sop://br4.gmtv.net:80/10089
+ESPN,sop://br4.gmtv.net:80/20078
+FOOD NETWORK HD,sop://br4.gmtv.net:80/21037
+FOX NEWS,sop://br4.gmtv.net:80/20763
+FOX NEWS NOW,sop://br4.gmtv.net:80/20763
+FOX WEST,sop://br4.gmtv.net:80/20701
+FXX,sop://br4.gmtv.net:80/10091
+GOLF,sop://br4.gmtv.net:80/23398
+HALLMARK,sop://br4.gmtv.net:80/10092
+HGTV US,sop://br4.gmtv.net:80/10017
+LIFETIME,sop://br4.gmtv.net:80/10042
+NASA LIVE,sop://br4.gmtv.net:80/20347
+NBA US1,sop://br4.gmtv.net:80/10025
+NBC GOLF,sop://br4.gmtv.net:80/10023
+NBC SPORTS BAY AREA,sop://br4.gmtv.net:80/10079
+NBC US 1,sop://br4.gmtv.net:80/10024
+SHOWTIME,sop://br4.gmtv.net:80/10020
+SPORTNET 360,sop://br4.gmtv.net:80/20725
+SPORTNET ON,sop://br4.gmtv.net:80/20722
+SPORTNET ONE,sop://br4.gmtv.net:80/20723
+SPORTNET WORLD,sop://br4.gmtv.net:80/20724
+STARZ  EAST,sop://br4.gmtv.net:80/10094
+STARZ EDGE,sop://br4.gmtv.net:80/10093
+STARZ ENCORE,sop://br4.gmtv.net:80/10095
+SYFY TV,sop://br4.gmtv.net:80/10096
+THE GOLF CHANNEL,sop://br4.gmtv.net:80/10063
+THE WEATHER NETWORK,sop://br4.gmtv.net:80/20737
+TNT,sop://br4.gmtv.net:80/20721
+TRACE SPORT STARS,sop://br4.gmtv.net:80/20046
+TV LAND,sop://br4.gmtv.net:80/10100
+USA NETWORK,sop://br4.gmtv.net:80/10012
+USA NETWORK HD,sop://br4.gmtv.net:80/10012
+WORLD FISHING,sop://br4.gmtv.net:80/20747
+加拿大,#genre#
+BNN BLOOMBERG,sop://br4.gmtv.net:80/20736
+CACC TV,sop://br4.gmtv.net:80/40005
+CBC NEWS,sop://br4.gmtv.net:80/20741
+COOKING CHANNEL CANADA,sop://br4.gmtv.net:80/20713
+CRAVE 1,sop://br4.gmtv.net:80/20716
+DISCOVERY CHANNEL CA,sop://br4.gmtv.net:80/50043
+Food Network CA,sop://br4.gmtv.net:80/20712
+FOOD NETWORK CA,sop://br4.gmtv.net:80/20712
+HGTV CA,sop://br4.gmtv.net:80/20738
+HGTV HD,sop://br4.gmtv.net:80/20738
+HISTORY,sop://br4.gmtv.net:80/20074
+NATIONAL GEOGRAPHIC 1,sop://br4.gmtv.net:80/20700
+NTV 7,sop://br4.gmtv.net:80/20405
+OMNI 1,sop://br4.gmtv.net:80/20726
+OMNI 1 CA,sop://br4.gmtv.net:80/20726
+OMNI 2,sop://br4.gmtv.net:80/20727
+OMNI 2 CA,sop://br4.gmtv.net:80/20727
+SPORTNET ON,sop://br4.gmtv.net:80/20722
+SPORTSNET 360,sop://br4.gmtv.net:80/20725
+The Weather Network CA,sop://br4.gmtv.net:80/20737
+TSN 1,sop://br4.gmtv.net:80/10055
+TSN 2,sop://br4.gmtv.net:80/10056
+TSN 3,sop://br4.gmtv.net:80/10057
+TSN 4,sop://br4.gmtv.net:80/10058
+TSN 5,sop://br4.gmtv.net:80/10059
+英国,#genre#
+AL JAZEERA,sop://br4.gmtv.net:80/20466
+BBC ONE,sop://br4.gmtv.net:80/20980
+CHANNEL 4,sop://br4.gmtv.net:80/20988
+CHANNEL 4 UK,sop://br4.gmtv.net:80/20988
+CHANNEL 5,sop://br4.gmtv.net:80/20989
+ITV 1,sop://br4.gmtv.net:80/20984
+ITV 2,sop://br4.gmtv.net:80/20985
+ITV 3,sop://br4.gmtv.net:80/20986
+ITV 3 FHD,sop://br4.gmtv.net:80/20986
+ITV 4,sop://br4.gmtv.net:80/20987
+LFC TV,sop://br4.gmtv.net:80/20920
+SKY NEWS HD,sop://br4.gmtv.net:80/20085
+SKY NEWS HD 1,sop://br4.gmtv.net:80/20085
+SKY SPORTS F1,sop://br4.gmtv.net:80/10071
+SKY SPORTS MAIN EVENT,sop://br4.gmtv.net:80/10064
+SKY SPORTS MAIN EVENT HD,sop://br4.gmtv.net:80/10060
+SKY SPORTS MIX,sop://br4.gmtv.net:80/10072
+SKY SPORTS MIX 1,sop://br4.gmtv.net:80/10072
+SKY SPORTS NEWS,sop://br4.gmtv.net:80/10019
+SKY SPORTS NEWS  1,sop://br4.gmtv.net:80/10019
+TNT SPORTS 3,sop://br4.gmtv.net:80/10083
+少兒,#genre#
+ANIMAX IDN,sop://br4.gmtv.net:80/50061
+ANIPLUS,sop://br4.gmtv.net:80/50060
+DISNEY CHANNEL,sop://br4.gmtv.net:80/20528
+DISNEY CHANNEL 1,sop://br4.gmtv.net:80/20528
+DISNEY JR HD-US,sop://br4.gmtv.net:80/10054
+DISNEY US 2,sop://br4.gmtv.net:80/10053
+DISNEY XD,sop://br4.gmtv.net:80/10053
+MENTARI TV,sop://br4.gmtv.net:80/50067
+MOMO親子台,sop://br4.gmtv.net:80/21101
+NICK ELODEON US,sop://br4.gmtv.net:80/21029
+NICK JR (ENG),sop://br4.gmtv.net:80/50065
+NICK JR (IDN),sop://br4.gmtv.net:80/50062
+NICK JR.兒童頻道,sop://br4.gmtv.net:80/20472
+NICK.JR,sop://br4.gmtv.net:80/20082
+NICK.JR ENG,sop://br4.gmtv.net:80/20082
+NICKELODEON US,sop://br4.gmtv.net:80/10046
+NICKELODEON-US,sop://br4.gmtv.net:80/10046
+動物星球 1,sop://br4.gmtv.net:80/20093
+動物星球 HD,sop://br4.gmtv.net:80/21003
+東森YOYO,sop://br4.gmtv.net:80/23291
+親子臺 1,sop://br4.gmtv.net:80/20148
+靖天映畫 HD,sop://br4.gmtv.net:80/20302
+龍華卡通,sop://br4.gmtv.net:80/20265
+電影,#genre#
+AFC,sop://br4.gmtv.net:80/50050
+AFC HD,sop://br4.gmtv.net:80/21002
+AMC電影臺,sop://br4.gmtv.net:80/20358
+AXN 臺灣,sop://br4.gmtv.net:80/23244
+BOO HD,sop://br4.gmtv.net:80/20420
+CATCHPLAY電影臺,sop://br4.gmtv.net:80/23050
+CCTV6電影,sop://br4.gmtv.net:80/20009
+CINEMAX(TW),sop://br4.gmtv.net:80/20771
+FASHION ONE,sop://br4.gmtv.net:80/20066
+FOOD NETWORK,sop://br4.gmtv.net:80/21037
+GTV TV,sop://br4.gmtv.net:80/23274
+HBO TW,sop://br4.gmtv.net:80/23071
+三立 INEWS,sop://br4.gmtv.net:80/20341
+中視菁采,sop://br4.gmtv.net:80/20089
+亞洲美食 1,sop://br4.gmtv.net:80/20361
+全球財經台,sop://br4.gmtv.net:80/20328
+台視HD,sop://br4.gmtv.net:80/20283
+國會頻道1,sop://br4.gmtv.net:80/20322
+好萊塢電影,sop://br4.gmtv.net:80/23303
+客家電視,sop://br4.gmtv.net:80/20249
+廣東衛視,sop://br4.gmtv.net:80/20042
+東森戲劇 1,sop://br4.gmtv.net:80/20288
+美亞電影,sop://br4.gmtv.net:80/20387
+美食星球 1,sop://br4.gmtv.net:80/20332
+霹靂臺灣臺,sop://br4.gmtv.net:80/20248
+韓國娛樂KMTV,sop://br4.gmtv.net:80/20306
+體育,#genre#
+ARENA 2,sop://br4.gmtv.net:80/20562
+ARENA HD,sop://br4.gmtv.net:80/20422
+ARENA SPORT 3,sop://br4.gmtv.net:80/10078
+ARENA SPORT 4,sop://br4.gmtv.net:80/10076
+ARENA SPORT 5,sop://br4.gmtv.net:80/10077
+BEIN MAX,sop://br4.gmtv.net:80/21014
+BEIN SPORTS  3,sop://br4.gmtv.net:80/10010
+BEIN SPORTS 1,sop://br4.gmtv.net:80/10008
+BEIN SPORTS 1 ID,sop://br4.gmtv.net:80/50121
+BEIN SPORTS 1 MY,sop://br4.gmtv.net:80/50123
+BEIN SPORTS 2,sop://br4.gmtv.net:80/10009
+BEIN SPORTS 2 ID,sop://br4.gmtv.net:80/50122
+BEIN SPORTS 3,sop://br4.gmtv.net:80/10010
+BEIN SPORTS 4,sop://br4.gmtv.net:80/10011
+BEIN SPORTS MAX,sop://br4.gmtv.net:80/50124
+BT SPORT 3,sop://br4.gmtv.net:80/10083
+CBS SPORTS NETWORK HD,sop://br4.gmtv.net:80/10031
+CCTV16奧林匹克,sop://br4.gmtv.net:80/20618
+CCTV5+體育,sop://br4.gmtv.net:80/20008
+CCTV5體育,sop://br4.gmtv.net:80/23007
+CHAMPIONS TV 1,sop://br4.gmtv.net:80/20552
+CHAMPIONS TV 2,sop://br4.gmtv.net:80/20553
+DAZN TV 1,sop://br4.gmtv.net:80/20331
+DAZN TV 2,sop://br4.gmtv.net:80/20077
+DIGI SPORTS 3 RO,sop://br4.gmtv.net:80/10080
+ELEVEN SPORTS NETWORK-US,sop://br4.gmtv.net:80/10061
+ELTA  4臺,sop://br4.gmtv.net:80/20373
+ELTA 1臺,sop://br4.gmtv.net:80/23253
+ELTA 1臺 HD,sop://br4.gmtv.net:80/23253
+ELTA 2臺,sop://br4.gmtv.net:80/23317
+ELTA 3 臺,sop://br4.gmtv.net:80/23219
+ESPN U HD-US,sop://br4.gmtv.net:80/10030
+ESPN-US,sop://br4.gmtv.net:80/10052
+EUROSPORT HD,sop://br4.gmtv.net:80/21036
+FIGHT SPORT,sop://br4.gmtv.net:80/50126
+FOX SPORTS 1,sop://br4.gmtv.net:80/10029
+FOX SPORTS 1 HD-US,sop://br4.gmtv.net:80/10029
+FOX SPORTS 2,sop://br4.gmtv.net:80/10028
+FOX SPORTS 2 HD-US,sop://br4.gmtv.net:80/10028
+FOXWEST,sop://br4.gmtv.net:80/20701
+GINX ESPORTS TV,sop://br4.gmtv.net:80/20052
+GOLF 1,sop://br4.gmtv.net:80/23398
+J SPORTS 1,sop://br4.gmtv.net:80/20171
+J SPORTS 2,sop://br4.gmtv.net:80/20172
+J SPORTS 3,sop://br4.gmtv.net:80/20173
+J SPORTS 4,sop://br4.gmtv.net:80/20174
+MLB NETWORK HD-US,sop://br4.gmtv.net:80/10027
+MNC SPORT 1,sop://br4.gmtv.net:80/50129
+NBA,sop://br4.gmtv.net:80/20079
+NBA HD-US,sop://br4.gmtv.net:80/10025
+NBA TV,sop://br4.gmtv.net:80/50130
+NBC GOLF-US,sop://br4.gmtv.net:80/10023
+NBC SPORTS BAY AREA 1,sop://br4.gmtv.net:80/10079
+NBC SPORTS NETWORK HD-US,sop://br4.gmtv.net:80/10016
+NBC-US,sop://br4.gmtv.net:80/10024
+NFL NETWORK FHD -US,sop://br4.gmtv.net:80/10022
+NHL NETWORK HD-US,sop://br4.gmtv.net:80/10021
+PINKFONG - LEARN & PLAY,sop://br4.gmtv.net:80/20590
+RTM,sop://br4.gmtv.net:80/20476
+SBS GOLF 1,sop://br4.gmtv.net:80/20216
+SKY SPORTS ARENA HD,sop://br4.gmtv.net:80/10067
+SKY SPORTS CRICKET HD,sop://br4.gmtv.net:80/10069
+SKY SPORTS F1 4K,sop://br4.gmtv.net:80/10071
+SKY SPORTS GOLF HD,sop://br4.gmtv.net:80/10070
+SKY SPORTS MAIN EVENT HD,sop://br4.gmtv.net:80/10064
+SKY SPORTS MIX HD,sop://br4.gmtv.net:80/10072
+SKY SPORTS NEWS HD-GB,sop://br4.gmtv.net:80/10019
+SKY SPORTS RACING,sop://br4.gmtv.net:80/10073
+SPO TV2,sop://br4.gmtv.net:80/21079
+SPOTV STADIA,sop://br4.gmtv.net:80/21012
+SPOTV1,sop://br4.gmtv.net:80/50127
+THE GOLF CHANNEL-US,sop://br4.gmtv.net:80/10063
+TRACE SPORT STARS 1,sop://br4.gmtv.net:80/20046
+TRACE URBAN,sop://br4.gmtv.net:80/20047
+TSN 1 CA,sop://br4.gmtv.net:80/10055
+TSN 2 CA,sop://br4.gmtv.net:80/10056
+TSN 3 CA,sop://br4.gmtv.net:80/10057
+TSN 4 CA,sop://br4.gmtv.net:80/10058
+TSN 5 CA,sop://br4.gmtv.net:80/10059
+USEESPORTS 1,sop://br4.gmtv.net:80/50132
+USEESPORTS 2,sop://br4.gmtv.net:80/50133
+WILLOW CRICKET HD USA,sop://br4.gmtv.net:80/10045
+WWE NETWORK HD-US,sop://br4.gmtv.net:80/10018
+WWE SUPERSLAM-GB,sop://br4.gmtv.net:80/10050
+五星體育,sop://br4.gmtv.net:80/20064
+博斯高球II HD,sop://br4.gmtv.net:80/20278
+廣東體育,sop://br4.gmtv.net:80/20023
+智林體育臺 1,sop://br4.gmtv.net:80/20045
+緯來體育臺 1,sop://br4.gmtv.net:80/20349
+新聞,#genre#
+BBC LIFESTYLE 1,sop://br4.gmtv.net:80/20787
+BBC WORLD NEWS 1,sop://br4.gmtv.net:80/20786
+CNN HD 1,sop://br4.gmtv.net:80/21023
+CP24,sop://br4.gmtv.net:80/20081
+DISCOVERY SCIENCE TW,sop://br4.gmtv.net:80/20785
+ESPN,sop://br4.gmtv.net:80/20078
+EURONEWS ENGLISH,sop://br4.gmtv.net:80/20354
+FRANCE 24,sop://br4.gmtv.net:80/20068
+NASA LIVE 1,sop://br4.gmtv.net:80/20347
+NBC2 NEWS,sop://br4.gmtv.net:80/20357
+TRAVEL CHANNEL,sop://br4.gmtv.net:80/23645
+TVBS新聞,sop://br4.gmtv.net:80/23103
+TVB無線新聞臺 1,sop://br4.gmtv.net:80/23110
+中天新聞臺,sop://br4.gmtv.net:80/23369
+中視新聞,sop://br4.gmtv.net:80/20368
+台視新聞HD,sop://br4.gmtv.net:80/20345
+國興衛視 1,sop://br4.gmtv.net:80/20147
+壹電視新聞 1,sop://br4.gmtv.net:80/20363
+寰宇新聞臺 1,sop://br4.gmtv.net:80/20310
+年代新聞臺 1,sop://br4.gmtv.net:80/23337
+新加坡亞洲新聞 1,sop://br4.gmtv.net:80/20234
+東森新聞,sop://br4.gmtv.net:80/23289
+東森財經,sop://br4.gmtv.net:80/23286
+民視新聞,sop://br4.gmtv.net:80/23336
+視納華仁紀實頻道,sop://br4.gmtv.net:80/20076
+達文西,sop://br4.gmtv.net:80/20094
+鏡新聞,sop://br4.gmtv.net:80/20616
+非凡新聞,sop://br4.gmtv.net:80/23295
+菲律賓,#genre#
+A2Z TV,sop://br4.gmtv.net:80/20884
+ABS-CBN NEWS,sop://br4.gmtv.net:80/20880
+BBC EARTH HD,sop://br4.gmtv.net:80/21005
+DISCOVERY CHANNEL,sop://br4.gmtv.net:80/50043
+DZRH TV,sop://br4.gmtv.net:80/20882
+GMA7,sop://br4.gmtv.net:80/20883
+IBC,sop://br4.gmtv.net:80/20885
+PBARUSH,sop://br4.gmtv.net:80/20889
+PTV4,sop://br4.gmtv.net:80/20890
+TV5 TV,sop://br4.gmtv.net:80/20891
+印度,#genre#
+BOOGLE BOLLYWOOD,sop://br4.gmtv.net:80/20137
+HISTORY TV,sop://br4.gmtv.net:80/20074
+HOLY GOD TV,sop://br4.gmtv.net:80/20127
+INDIA TV,sop://br4.gmtv.net:80/20119
+JAYA MAX,sop://br4.gmtv.net:80/20549
+JAYA MOVIES,sop://br4.gmtv.net:80/21052
+JAYA PLUS,sop://br4.gmtv.net:80/21042
+JAYA TV,sop://br4.gmtv.net:80/20129
+KTV,sop://br4.gmtv.net:80/20138
+MAKKAL TV,sop://br4.gmtv.net:80/21047
+NEWS 7 TAMIL,sop://br4.gmtv.net:80/20120
+POLIMER NEWS,sop://br4.gmtv.net:80/20122
+PUTHIYA THALAIMURAI,sop://br4.gmtv.net:80/20131
+RAJ NEWS,sop://br4.gmtv.net:80/20136
+SIX TV,sop://br4.gmtv.net:80/20133
+SRI SANKARA TAMIL,sop://br4.gmtv.net:80/20126
+STAR ASTRO,sop://br4.gmtv.net:80/21054
+STAR SPORT,sop://br4.gmtv.net:80/10033
+STAR VIJAY,sop://br4.gmtv.net:80/21054
+SUN LIFE,sop://br4.gmtv.net:80/21077
+SUN MUSIC,sop://br4.gmtv.net:80/21055
+SUN NEWS,sop://br4.gmtv.net:80/21031
+SUN TV,sop://br4.gmtv.net:80/21056
+TV5,sop://br4.gmtv.net:80/20132
+VANITHA TV,sop://br4.gmtv.net:80/20128
+VENDHAR TV,sop://br4.gmtv.net:80/20134
+WILLOW CRICKET US,sop://br4.gmtv.net:80/10045
+ZEE TAMIL,sop://br4.gmtv.net:80/21094
+ZEE THIRAI,sop://br4.gmtv.net:80/20139
+泰國,#genre#
+3 บวก,sop://br4.gmtv.net:80/20833
+7เอชดี,sop://br4.gmtv.net:80/20806
+CHANNEL 8 TH,sop://br4.gmtv.net:80/20832
+DLTV 1,sop://br4.gmtv.net:80/20836
+DLTV 2,sop://br4.gmtv.net:80/20837
+DLTV 3,sop://br4.gmtv.net:80/20840
+DLTV 4,sop://br4.gmtv.net:80/20841
+DLTV 5,sop://br4.gmtv.net:80/20842
+HAPPY TV 65,sop://br4.gmtv.net:80/20813
+MV ลาว 5,sop://br4.gmtv.net:80/20812
+MVC,sop://br4.gmtv.net:80/20814
+MVM,sop://br4.gmtv.net:80/20816
+MVTV,sop://br4.gmtv.net:80/20817
+NNU 5 HD,sop://br4.gmtv.net:80/20834
+ONE 31,sop://br4.gmtv.net:80/20809
+THAI PBS 3,sop://br4.gmtv.net:80/20835
+TTD 1,sop://br4.gmtv.net:80/20810
+TVB TH,sop://br4.gmtv.net:80/20826
+VTV,sop://br4.gmtv.net:80/20821
+ชจีเอ็มเอ็ม 25,sop://br4.gmtv.net:80/20808
+ช่อง 8,sop://br4.gmtv.net:80/20807
+บันเทิงเกินร้อย 3,sop://br4.gmtv.net:80/20822
+ราม่า CHANNEL,sop://br4.gmtv.net:80/20824
+ลิโด้ CHANNEL,sop://br4.gmtv.net:80/20825
+สกาล่า CHANNEL,sop://br4.gmtv.net:80/20827
+สยาม CHANNEL,sop://br4.gmtv.net:80/20828
+สามเณรปลูกปัญญาธรรม,sop://br4.gmtv.net:80/20854
+อมรินทร์ทีวี HD,sop://br4.gmtv.net:80/20855
+อีสานทีวี,sop://br4.gmtv.net:80/20830
+เนชั่น ทีวี 22,sop://br4.gmtv.net:80/20856
+เวิร์คพอยท์ ทีวี,sop://br4.gmtv.net:80/20857
+ไทบ้าน 83,sop://br4.gmtv.net:80/20831
+ไทยรัฐ ทีวี HD,sop://br4.gmtv.net:80/20860
+澳大利亞,#genre#
+7-FLIX,sop://br4.gmtv.net:80/20931
+7-MATE,sop://br4.gmtv.net:80/20932
+7-NOW,sop://br4.gmtv.net:80/20634
+7-TWO,sop://br4.gmtv.net:80/20933
+9 NEWS TV,sop://br4.gmtv.net:80/20968
+9-LIFE,sop://br4.gmtv.net:80/20935
+ABC AUSTRALIA,sop://br4.gmtv.net:80/21071
+ABC AUSTRALIA HD,sop://br4.gmtv.net:80/20936
+ABC NEWS 1,sop://br4.gmtv.net:80/20938
+ABC NEWS HD,sop://br4.gmtv.net:80/20243
+ABC TV,sop://br4.gmtv.net:80/20939
+AUSBIZ TV,sop://br4.gmtv.net:80/20967
+BLOOMBERG TV,sop://br4.gmtv.net:80/20943
+CBN NEWS,sop://br4.gmtv.net:80/20293
+EXPO CHANNEL,sop://br4.gmtv.net:80/20944
+FOX SPORTS 501,sop://br4.gmtv.net:80/20945
+FOX SPORTS 502,sop://br4.gmtv.net:80/20946
+FOX SPORTS 503,sop://br4.gmtv.net:80/20947
+FOX SPORTS 504,sop://br4.gmtv.net:80/20948
+FOX SPORTS 505,sop://br4.gmtv.net:80/20949
+FOX SPORTS 506,sop://br4.gmtv.net:80/20950
+FOX SPORTS 507,sop://br4.gmtv.net:80/20951
+FOX SPORTS NEWS,sop://br4.gmtv.net:80/20952
+GUSTO TV,sop://br4.gmtv.net:80/20953
+INSIGHT TV,sop://br4.gmtv.net:80/20954
+INWONDER TV,sop://br4.gmtv.net:80/20956
+JUICE TV,sop://br4.gmtv.net:80/20957
+RACING COM,sop://br4.gmtv.net:80/20959
+SBS FOOD,sop://br4.gmtv.net:80/20961
+SBS VICELAND,sop://br4.gmtv.net:80/20962
+SBS WORLD MOVIES,sop://br4.gmtv.net:80/20963
+SKY NEWS,sop://br4.gmtv.net:80/20964
+SKY RACING 1,sop://br4.gmtv.net:80/20965
+SKY RACING 2,sop://br4.gmtv.net:80/20966
+越南,#genre#
+ANTV VN,sop://br4.gmtv.net:80/20430
+BBC EARTH VN,sop://br4.gmtv.net:80/20788
+BBC LIFESTYLE VN,sop://br4.gmtv.net:80/20787
+DISCOVERY DMAX VN,sop://br4.gmtv.net:80/20058
+DISCOVERY VN,sop://br4.gmtv.net:80/20752
+HBTV VN,sop://br4.gmtv.net:80/20442
+HTV1 VN,sop://br4.gmtv.net:80/20443
+HTV3 VN,sop://br4.gmtv.net:80/20449
+HTV4 VN,sop://br4.gmtv.net:80/20461
+HTV7 VN,sop://br4.gmtv.net:80/20462
+HTV9 VN,sop://br4.gmtv.net:80/20463
+QRT VN,sop://br4.gmtv.net:80/20452
+TIEN GIANG,sop://br4.gmtv.net:80/20458
+VTV1 VN,sop://br4.gmtv.net:80/20429
+VTV2 VN,sop://br4.gmtv.net:80/20431
+VTV3 VN,sop://br4.gmtv.net:80/20432
+VTV4 VN,sop://br4.gmtv.net:80/20434
+VTV5 VN,sop://br4.gmtv.net:80/20435
+VTV7 VN,sop://br4.gmtv.net:80/20437
+VTV8 VN,sop://br4.gmtv.net:80/20440
+VTV9 VN,sop://br4.gmtv.net:80/20441
+印尼,#genre#
+AFC IN,sop://br4.gmtv.net:80/50050
+ARIRANG,sop://br4.gmtv.net:80/50109
+AXN ID,sop://br4.gmtv.net:80/53017
+BLOOMBERG ID,sop://br4.gmtv.net:80/50032
+CHINESE DRAMA,sop://br4.gmtv.net:80/50033
+CNBC  ID,sop://br4.gmtv.net:80/50027
+HBO FAMILY ID,sop://br4.gmtv.net:80/50009
+HBO HD ID,sop://br4.gmtv.net:80/53006
+I - KONSER ID,sop://br4.gmtv.net:80/50115
+KOMPAS TV,sop://br4.gmtv.net:80/50031
+LOVE NATURE,sop://br4.gmtv.net:80/50108
+METRO TV,sop://br4.gmtv.net:80/50030
+PRAMBORS,sop://br4.gmtv.net:80/50116
+RODJA TV,sop://br4.gmtv.net:80/50037
+SCTV,sop://br4.gmtv.net:80/50021
+TLC,sop://br4.gmtv.net:80/50051
+TRANS TV ID,sop://br4.gmtv.net:80/50019
+TVMU ID,sop://br4.gmtv.net:80/50039
