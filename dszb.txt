@@ -116,7 +116,7 @@ RACER Network,https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.
 PFL,https://aka-live1050.delivery.roku.com/120da388-708f-4b8f-b4f4-8d564c348eb1/t2-origin/out/v1/live_1080.m3u8
 UFC,https://linear-893.frequency.stream/dist/xumo/893/hls/master/playlist.m3u8
 UFC,https://jmp2.uk/plu-677d9adfa9a51b0008497fa0.m3u8
-ESPN,http://live.iptvtotaal.com:8000/039297388/686957770/29753
+ESPN,http://doubleclicktv.live:80/natashahawkins/1784295306/919
 Sky Sports Football UK,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53980
 
 TNT Sports 1,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53315
