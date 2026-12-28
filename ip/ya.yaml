@@ -1,17 +1,29 @@
 proxies:
-- name: '🇭🇰 香港-HK-Communications #856'
+- name: 'DE-自己德国'
   type: vmess
-  server: 45.194.20.61
-  port: 23309
+  server: 47.86.198.75
+  port: 80
   cipher: auto
-  uuid: c5f7bfab-65d0-4741-9b19-b9665e66c60c
+  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
   alterId: 0
   tls: false
+  network: ws
+  ws-opts:
+    path: /spn.html
+    headers:
+      Host: realname.chinatelecomhk.com
+- type: anytls
+  name: 'HK-自己香港1'
+  server: 47.86.198.75
+  port: 443
   udp: true
-  network: tcp
+  sni: checkout.2degrees.nz
+  skip-cert-verify: true
+  packet-encoding: xudp
+  password: 61e7a628ee3d9a93e5abf59c76b564ae
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '🇹🇼 台湾-gcp-tw #992'
+  name: 'TW-自己台湾'
   network: tcp
   port: 443
   reality-opts:
@@ -29,24 +41,12 @@ proxies:
   udp: true
   uuid: e9482452-e394-40b4-b6ff-07968f57cd05
   servername: itunes.apple.com
-- name: '🇭🇰 香港-香港-WS-80 #1419'
-  type: vmess
-  server: 47.86.198.75
-  port: 80
-  cipher: auto
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  alterId: 0
-  tls: false
-  network: ws
-  ws-opts:
-    path: /spn.html
-    headers:
-      Host: realname.chinatelecomhk.com
+
 - type: trojan
   password: 8086d45e-7c15-4cb3-8576-0eeff9459b78
   server: heofjk.cf.877774.xyz
   port: 443
-  name: '🇺🇸 美国-香港trojan1 #1229'
+  name: 'US-自己美国'
   sni: 9l3ysxf7rj3nz549.tkgogocsgo.top
   network: ws
   ws-opts:
@@ -88,12 +88,3 @@ proxies:
     path: /8560ed13-c508-47e6-bf90-3ad8058c59d9-vw
   encryption: mlkem768x25519plus.native.0rtt.nzagi4uLiIs7DNcWU1HFEBkXQkVikoq2tbJ8hBddC5fOc8ckuoCmTNvF31cMOhgqlJhDWKekbfR3PjmVwruEmmIrEQkbRFWjzhdoNMUjDdwtH_MyWSZNI6LE9LyGoCFbSEGopylraemGYjFPsrWFUSsawSVFH3XAcUukd4Y8z9irnWkbnXuhsgBAUaUFFKFc1xYOnFEmFVzPCpqT12KAK0UfEJBKNRgrDkS1PKOYCGsSbtcEwOSkcidjfHUEJwVU6lbAGEmW_7Ku1wOTHFM9iVrNJTKygAuNkTahYWo7iNN1mXwFCTYOidu_kxRllfQw24k3PaEnktfGA1VsEdQ_zxYkzbJjF-SoLTarC5QV0gFBAwQyO7duHasbQ2Cvobkc2ykNV9uIjqTOPgufCQNirFIanLRP5xkHyQfPZmq-rzgaOtQU_fJZM_QLsKlHq7Mu-1sZfTeEsEMq9wM9V_wArUVTliKybZyI-MGHt5BB1aMoASOhPrl2pbe52hy7JKoSoxSbDsuyFQnFbiYJx0B9aRGTIqhME5ifpmJNwqOp4WIhxettG7hS87Y7NhmYbLGA_NRjjDUrjhpr1HJjjqmdsRG26gRm02Wk0BsZ2yk57AMX12GnLpqrPADAD8QHx1UD9yStYAwWjbO8U1WRixC8h8Kv6-dX75RC7bpKZLwL8pVtdWunH-BVvkNtaiwzjZVYLoA_VuqU9XBXCfGeW_gel9MxKUaCU2qrvgyZpWUYeBAgr-bHfosFZoW4ccla7SCAPbwVJOWpSNojQIM2ukGLBWd-PHjC0wwTD8krpodrtGMmNQmfLFGFRdVOmOQqeKiNnSuAXcSs50Z1LuBtC2e0V4c_G5pyZdNHAPGt9iZvNnGXaXw0zuzOgvCkXhRygqJgiGsqXdEPFEQcqOQInIMCZjvP1FTN1vU372IYP5lzWkN71VglP4CRjoap_XGYnKS9b-BiWmporTNssYBf9IwZNFuOZ8dXr6xQXHSpJrcaaZgftjoxrZcOjZB-luAe1ih8HtcXmdoz6IMgN5fD1CUTBZvEMNWJE1ctUJehJiKru3zEGhY7rQp74cpk_VkP1Ty_jCCwihkKV2xsd3gR4KV3k6gRlmskphBtW8kJjis_aBt6DoGm8gO4roiD3DGaKdwCfwSSHwJ4DME_v-aagYxStQisf7izGaG83QwCSNu-CkwMGbwLvRwcfYyR1yMqw1tbHmNBbgUHH5y4Pmh730NvvdZydMREEzkGaHBZrsLFLFyMzTBwnbknwHE7TSyipWK1WIiVeayxV3aw-xs_TKoLMEIEdgepQUWLXlsy-5csUTRtNltP36EX3JeFP1Io2Noam9KIYnodDhMDt1Y9qoxngwyeG8aHsYoRS-E4TzyEz-hpIniVLlZVJCizwps_OJGU1RNyicFldIPAfbeZMHYD9sMDHdWdbyqU9zyJu9yzmVi8twUKKHk9L6ZeQYoiZTlfU1FeSMRCAC0_roB10keHYra1mcUgU-CbAdwBI_e-KQKkOzM4TwxwyofOBrG9vwhSvyY1PPyTeIj_Q3Dl83fUAKPaNzD6jeYZmHLzmIwdSXA
   servername: recruitment-dover-photographs-scholar.trycloudflare.com
-- type: anytls
-  name: '🇭🇰 香港-香港443 #1425'
-  server: 47.86.198.75
-  port: 443
-  udp: true
-  sni: checkout.2degrees.nz
-  skip-cert-verify: true
-  packet-encoding: xudp
-  password: 61e7a628ee3d9a93e5abf59c76b564ae
