@@ -1,5 +1,7 @@
-trojan://123456@34.80.15.95:443?security=tls&sni=tw.ctt25.uk&fp=chrome&type=tcp&headerType=none#TW%F0%9F%87%B9%F0%9F%87%BC
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@136.176.200.9:19999?#TW
+vless://6628aab6-60e5-4c21-9133-39d8b6b8f965@xray.ivdrk.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=xray.ivdrk.com&fp=chrome&pbk=E2ktDKnQikm3s9nv9UAaQ-q-PuFSV3yyom1oJUfTC2g&sid=bfa6ebcef6013dc1&type=tcp&packetEncoding=xudp#🇺🇸 美国-DMIT-REALITY #991
+vless://8560ed13-c508-47e6-bf90-3ad8058c59d9@www.shopify.com:443?encryption=none&security=tls&sni=recruitment-dover-photographs-scholar.trycloudflare.com&fp=chrome&type=ws&host=recruitment-dover-photographs-scholar.trycloudflare.com&path=%2F8560ed13-c508-47e6-bf90-3ad8058c59d9-vw&packetEncoding=xudp#🇺🇸 美国-vless-ws-tls-argo-enc-vision-VM-0-5-debi #602
+anytls://61e7a628ee3d9a93e5abf59c76b564ae@47.86.198.75:443?peer=checkout.2degrees.nz&insecure=1&udp=1&fingerprint=chrome#🇭🇰 香港-香港443 #1425
+vless://e9482452-e394-40b4-b6ff-07968f57cd05@marznode-tw.woyoukunle.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=itunes.apple.com&fp=chrome&pbk=6jUidptHnsgdePnK0Jr7VUvQHX0GuV3dLwEjJfZrBH0&sid=8a951ea5fdf89136&type=tcp#🇹🇼 台湾-gcp-tw #992
 
 
 
