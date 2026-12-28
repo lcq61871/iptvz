@@ -1,14 +1,10 @@
-vless://6628aab6-60e5-4c21-9133-39d8b6b8f965@xray.ivdrk.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=xray.ivdrk.com&fp=chrome&pbk=E2ktDKnQikm3s9nv9UAaQ-q-PuFSV3yyom1oJUfTC2g&sid=bfa6ebcef6013dc1&type=tcp&packetEncoding=xudp#🇺🇸 美国-DMIT-REALITY #991
-vless://8560ed13-c508-47e6-bf90-3ad8058c59d9@www.shopify.com:443?encryption=none&security=tls&sni=recruitment-dover-photographs-scholar.trycloudflare.com&fp=chrome&type=ws&host=recruitment-dover-photographs-scholar.trycloudflare.com&path=%2F8560ed13-c508-47e6-bf90-3ad8058c59d9-vw&packetEncoding=xudp#🇺🇸 美国-vless-ws-tls-argo-enc-vision-VM-0-5-debi #602
-anytls://61e7a628ee3d9a93e5abf59c76b564ae@47.86.198.75:443?peer=checkout.2degrees.nz&insecure=1&udp=1&fingerprint=chrome#🇭🇰 香港-香港443 #1425
-vless://e9482452-e394-40b4-b6ff-07968f57cd05@marznode-tw.woyoukunle.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=itunes.apple.com&fp=chrome&pbk=6jUidptHnsgdePnK0Jr7VUvQHX0GuV3dLwEjJfZrBH0&sid=8a951ea5fdf89136&type=tcp#🇹🇼 台湾-gcp-tw #992
-
-
 
 ss://YWVzLTI1Ni1nY206MGRjMGI0ZTgtYjcyZS0zNjAzLWJhZGUtMDU2MDlmOTEzMmMw@v.4.g.6.4.0.6.9.6.hk01-ae5.entry.v51124-3a.qpon:19273?#DE-自己德国
 anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?peer=images.ctfassets.net&insecure=1&udp=1&fingerprint=chrome#HK-自己香港1
 vless://4129e82f-1e67-4fa3-be62-d6addd467a31@43.174.194.1:443?encryption=none&security=tls&sni=rogerfederer.pages.dev&fp=chrome&type=ws&host=rogerfederer.pages.dev&path=%2F#HK-自己香港2
-anytls://f3a85120d62bccf8@aab44a56-f71f-4907-8833-27168f9ec490.k1.railgun.dnsbot.net:443?peer=6017.default.cloudflare.systems&insecure=1&alpn=h2,http/1.1&udp=1&fingerprint=chrome#TW-自己台湾
+
+vless://e9482452-e394-40b4-b6ff-07968f57cd05@marznode-tw.woyoukunle.top:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=itunes.apple.com&fp=chrome&pbk=6jUidptHnsgdePnK0Jr7VUvQHX0GuV3dLwEjJfZrBH0&sid=8a951ea5fdf89136&type=tcp#TW-自己台湾
+
 hysteria2://hr4C33iE6Pzy0dun@gary05.1688848.xyz:50369?peer=www.bing.com&insecure=1&alpn=h3#US-自己美国
 ss://YWVzLTI1Ni1nY206MGRjMGI0ZTgtYjcyZS0zNjAzLWJhZGUtMDU2MDlmOTEzMmMw@v.4.g.6.4.0.6.9.6.hk01-ae5.entry.v51124-3a.qpon:19273?#🇩🇪DE¹-US⁰_8|13%|GPT⁺|GM⁻|CP|YT|TK|NF|D+|X|Succeed|[广播|机房] 
 
