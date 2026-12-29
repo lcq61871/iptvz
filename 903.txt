@@ -76,6 +76,8 @@ CCTV-高尔夫网球D,http://104.152.209.49:8181/720p/gefwq.m3u8
 凤凰香港,https://cdn.qd.je/163189/fhhk
 无线新闻台,https://cdn.qd.je/163189/wxxw
 澳视澳门,https://cdn.qd.je/163189/asam
+SUPER 獎門人,http://caonima.898757.xyz/l/2DfzBKPQeMua43YTjkmTYfQ_lNfIeBnguK7LKmFggHdFfKlTCSD2jsqsEtt9t8Jz/index.m3u8
+SUPER 金曲,http://caonima.898757.xyz/l/8u1od0xgY8_gMJojdsGJYGdBGm7QVNyl3wFBc8GPYs0pkL2HdOAfIO5N_NWhNimo/index.m3u8
 千禧经典台,https://cdn.qd.je/163189/tvbc
 TVB亚洲武侠,http://cdn5.163189.xyz/163189/yzwx
 东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
@@ -122,7 +124,15 @@ Sky Sports Football UK,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC
 
 TNT Sports 1,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53315
 Eurosport 1,http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+Eurosport 2,http://46.244.99.71:8181/stream/74/index.m3u8
+Eurovision Sport,https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+
 BEIN SPORTS,https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+Elta体育1台,http://caonima.898757.xyz/l/GmGO-O-kTgA0hmWePRqqlp5nziOSDH_TBs1oR6x4LxI55N6Zbf2aGwx-DJvcHT7O/index.m3u8
+Elta體育2台,http://caonima.898757.xyz/l/w5DvENxzb89aVGY8P7qPqgh26jAQ-J9kuPJvXs7TK5_NdEHZusRJE5fokEjmxAYK/index.m3u8
+博斯網球台,http://caonima.898757.xyz/l/KvC8vToBgltKFLOZV6rnX8mnVwse-bcG_Afy6Vft1UK8Y7Jtyio7QiODBQNz7laJ/index.m3u8
+博斯魅力台,http://caonima.898757.xyz/l/BKki6rJCpiZfDSDtYKdCZkZO3N94vQUg9vr2FYTJyZD2zCPsfZoNaQZ7J7R2pJlL/index.m3u8
+博斯無限台,http://caonima.898757.xyz/l/GRkYuvWzj0HdnYlWY0dXV5Ct5aI4wZTDQnk_2WfU2_2jaN4MvI9Lz3tLPXmNlTz4/index.m3u8
 
 咪咕体育,#genre#
 
