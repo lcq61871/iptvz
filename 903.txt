@@ -84,6 +84,10 @@ TVB亚洲武侠,http://cdn5.163189.xyz/163189/yzwx
 华视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 民视新闻,https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
 TVBS新闻,https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
+民視旅遊台,http://caonima.898757.xyz/l/NQF1RhfwsB_WnPwi_Dtk42uIVLwladRqs8mUDC25xP1243p2MKMQH-f7JOogS0JA/index.m3u8
+亞洲旅遊台,http://caonima.898757.xyz/l/0EfJwQbdksp20zFTSejpIVHu9EIJKrQoJpzLVylV1Ol5f7f2dMyfvOd8M28TErpy/index.m3u8
+愛爾達生活旅遊台,http://caonima.898757.xyz/l/B9PO-kEVWDkVQz3uXn4VhhMj6wqUTZCwOQ7zgO8LYbHomZRmkQEulLVGJwlzAQP1/index.m3u8
+
 朝鲜KCTV,https://stream.intchoson.com/kctv/main_stream.m3u8
 Astro欢喜台,https://cdn3.indevs.in/stream/live/hxt/
 FashionTV FR,https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8
