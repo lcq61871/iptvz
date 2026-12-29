@@ -147,6 +147,12 @@ https://d2jc41c1shgcol.cloudfront.net/live/ctsnewsqt/playlist.m3u8
 https://d2jc41c1shgcol.cloudfront.net/live/ftvnewsqt/playlist.m3u8
 #EXTINF:-1 group-title="🌏港澳台美",TVBS新闻
 https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
+#EXTINF:-1 group-title="🌏港澳台美",民視旅遊台
+http://caonima.898757.xyz/l/NQF1RhfwsB_WnPwi_Dtk42uIVLwladRqs8mUDC25xP1243p2MKMQH-f7JOogS0JA/index.m3u8
+#EXTINF:-1 group-title="🌏港澳台美",亞洲旅遊台
+http://caonima.898757.xyz/l/0EfJwQbdksp20zFTSejpIVHu9EIJKrQoJpzLVylV1Ol5f7f2dMyfvOd8M28TErpy/index.m3u8
+#EXTINF:-1 group-title="🌏港澳台美",愛爾達生活旅遊台
+http://caonima.898757.xyz/l/B9PO-kEVWDkVQz3uXn4VhhMj6wqUTZCwOQ7zgO8LYbHomZRmkQEulLVGJwlzAQP1/index.m3u8
 #EXTINF:-1 group-title="🌏港澳台美",朝鲜KCTV
 https://stream.intchoson.com/kctv/main_stream.m3u8
 #EXTINF:-1 group-title="🌏港澳台美",Astro欢喜台
