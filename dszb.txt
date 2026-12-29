@@ -76,6 +76,8 @@ CCTV-高尔夫网球D,http://104.152.209.49:8181/720p/gefwq.m3u8
 凤凰香港,https://cdn.qd.je/163189/fhhk
 无线新闻台,https://cdn.qd.je/163189/wxxw
 澳视澳门,https://cdn.qd.je/163189/asam
+SUPER 獎門人,http://caonima.898757.xyz/l/2DfzBKPQeMua43YTjkmTYfQ_lNfIeBnguK7LKmFggHdFfKlTCSD2jsqsEtt9t8Jz/index.m3u8
+SUPER 金曲,http://caonima.898757.xyz/l/8u1od0xgY8_gMJojdsGJYGdBGm7QVNyl3wFBc8GPYs0pkL2HdOAfIO5N_NWhNimo/index.m3u8
 千禧经典台,https://cdn.qd.je/163189/tvbc
 TVB亚洲武侠,http://cdn5.163189.xyz/163189/yzwx
 东森新闻,https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
