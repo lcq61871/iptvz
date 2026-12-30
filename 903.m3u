@@ -167,6 +167,14 @@ https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043
 https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 #EXTINF:-1 group-title="🌏港澳台美",MTV
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53369
+#EXTINF:-1 group-title="🌏港澳台美",My sun music
+http://1705gdn-ott.ovh:80/live/43TQ1YE/N74E12N/1052604.ts
+#EXTINF:-1 group-title="🌏港澳台美",9x JaLwa
+https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
+#EXTINF:-1 group-title="🌏港澳台美",Epic Music Digital
+https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
+#EXTINF:-1 group-title="🌏港澳台美",YRF Music
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",CCTV5体育
 http://bobohome.ignorelist.com:20247/migu?id=641886683.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",CCTV5+体育赛事
@@ -191,8 +199,12 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53979
 http://doubleclicktv.live:80/natashahawkins/1784295306/885
 #EXTINF:-1 group-title="🏟️体育赛事",NBA TV
 http://edge02.cdn.omxx.net/live/en/us/unit/nba_tv/index.m3u8
-#EXTINF:-1 group-title="🏟️体育赛事",DAZN Ringside
-https://amg00451-dazn-daznringside-lgus-2f6xc.amagi.tv/ts-us-w2-n2/playlist/amg00451-dazn-daznringside-lgus/cb573d18796c648b92d43b67cef94982847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258ae714cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7f9e70f11db69f7b6014bc32e45fa83439fd501b3d6805a83118473a41398c7f0dad218808c80599706e627475c276b90837c9ec856b3a8f50354a7550d703776c39cbedf6519bb1d31369ffecfac2bf312dafb42eb050c972dac72de42e00cab0db4af48a3a6c9b828240282e7705c7ddc8fc98bff267db96bfaa9ecaf1c16f4cd305d71e04efd1d0619bbd8f64efca97897b230cbb0661337d482409791c0e485d5b66eb216f79db5f253434a704a06834bab9968cf30cd7ddaa1794c6769619bb376e1b9ed67004772dcc334b8121faa959f82cd093ede611f289b0aa860314dfe134948c409c6bb1040a6112fa16f7e9137348451b2bf28e5b5d8ea0828b0d0d3308f05818e2df6c630964e13773196dc18621f3017bcef621e7e6fca40f3c0c3fb727b6c869df6c8e9760f34102d7731d1908d179a8ad3671410c021410a112b3eb025eb33a46a22012ada50d2bc197a840b245f8acd55667b5ca6f79fa0aaf3f71ef615bccef92a613a4973ae270a346bc6a4812b8d5225455b6db030577792357f77d8b9f4bfe4ea02cf9877e43c67026ac6f51e457b3f190831bfb55efe7dc7ac349da6901da6818c1656cb3db311069bc2cf65f7e3f3a82562ab8b672958a1f615f65a02e92a8e55e2be71dca31b0409324444c787508d31d3b3a1e61baa138f7a2d5ac65d86c696d9be6752f4df4d3a2507277e15354d022396f9f0595a3886d326e24ea8ef50bf4b57363248da870c2cf6821927b81048498685f4a682ee263cf734841faf6107b519043e93aa528eb89bc3c7dd143e6bd8b2b802b2a78995d5c6cf541261060bb2e77e6a43e116d5b15d91c77b7deb9ac5f0db1cf11f860e8ea58b749b56cdcab81de0858eeee97e015f594e8eaf9d962fee8f35758952ed6c0e21a1d0909e0dfadeaf497fee4df2f76f04c8055979f999c65eb241d3e73d39a984664cdb6020d892944c75f30788151c49c3f4bc5c23a5ac6745cef0ef952469ce6d35e1494760de0d90e59e4f1f2b388e622b8b2a019e7e87c9a33131af61f914420702011708c2411e568ce4a5ce68d0b6bacb180d810c880e2cbe398bcb44b3b005ede78e93fca050edc086906ee1b89559c983b73de2d7f750e6428a22ff3b64b4d6dfff87c2c6beddd01c53225b25f106e57980cfa59d74495f348e4f737d21f219cc1c1a13baf0159bf7033cdd9eca0acd50001e420c669b50febd05584926bee37fb6d47e2d3c3f67a69050f75b9f6d3fa97b3bfd1666191a477544a19cc2529e0ad465bef95c4fb4d6e0ec76a9fc718edcb5e7bc481acb1d731d1fd7e4d9e3a52b5fcb9d84953a7f92ab34e56212171fc28bf2096bb8864e45dfad8273b7b919f73b3e1860df89ee7f8d488b3cee5048c979b6db487ec699132431e66ec19e9320709f2eb5626ef1f1045c3dabc577ae157ad12cff31/171/1920x1080_5903040/index.m3u8
+#EXTINF:-1 group-title="🏟️体育赛事",gold star
+https://moviethls.wns.live/hls/stream.m3u8
+#EXTINF:-1 group-title="🏟️体育赛事",Eurovision sport
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 group-title="🏟️体育赛事",HTspor TV
+https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
 #EXTINF:-1 group-title="🏟️体育赛事",MotoGP Channel
 http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhmncrrfDdcTeEru4Cdyqnvo
 #EXTINF:-1 group-title="🏟️体育赛事",Fubo Sports Network
@@ -217,8 +229,10 @@ http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53315
 http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",Eurosport 2
 http://46.244.99.71:8181/stream/74/index.m3u8
-#EXTINF:-1 group-title="🏟️体育赛事",Eurovision Sport
-https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 group-title="🏟️体育赛事",Eurosport 1
+http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
+#EXTINF:-1 group-title="🏟️体育赛事",Eurosport 2
+http://46.244.99.71:8181/stream/74/index.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",BEIN SPORTS
 https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 group-title="🏟️体育赛事",Elta体育1台
