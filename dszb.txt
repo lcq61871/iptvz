@@ -99,7 +99,7 @@ My sun music,http://1705gdn-ott.ovh:80/live/43TQ1YE/N74E12N/1052604.ts
 9x JaLwa,https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 Epic Music Digital,https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
 YRF Music,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
-HINDI - ZEE CINEMA FHD,http://sofinet.store:80/live/4WUHW5V/952LSKD/1020175.ts
+HINDI - ZEE CINEMA FHD,http://sofinet.store:80/live/4WUHW5V/952LSKD/1020198.ts
 HINDI - STAR GOLD FHD,http://sofinet.store:80/4WUHW5V/952LSKD/1020175
 
 
