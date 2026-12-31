@@ -95,10 +95,14 @@ CNN,https://ds2c506obo7m8.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b7
 NBC News,https://d4whmvwm0rdvi.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-linear/3e088b25-3e79-4f34-bbdf-afbcd40497f3/4.m3u8
 Love Nature 4K,https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 MTV,http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/53369
+My sun music,http://sofinet.store:80/live/4WUHW5V/952LSKD/72123.ts
 My sun music,http://1705gdn-ott.ovh:80/live/43TQ1YE/N74E12N/1052604.ts
 9x JaLwa,https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 Epic Music Digital,https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
 YRF Music,https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+HINDI - ZEE CINEMA FHD,http://sofinet.store:80/live/4WUHW5V/952LSKD/1020198.ts
+HINDI - STAR GOLD FHD,http://sofinet.store:80/4WUHW5V/952LSKD/1020175
+
 
 🏟️体育赛事,#genre#
 
